@@ -1,0 +1,83 @@
+{
+  "ngay_iso": "2026-11-11",
+  "gio": "08:30",
+  "tieu_de_lon": "Lạm phát Mỹ gây bất ngờ, sàn lớn nhất thế giới ra tay, còn Phố Wall thì nhắm tới stablecoin",
+  "mo_dau": "Thị trường vừa trải qua một đêm không mấy dễ chịu. Chart vẫn đỏ sau giờ công bố CPI, nhưng những tin đáng chú ý nhất lại không chỉ nằm ở giá: từ thông điệp mới của Fed, quyết định của sàn lớn nhất thế giới cho tới khoản tiền trăm triệu đô mà các ngân hàng Phố Wall được cho là đang chuẩn bị.",
+  "tin": [
+    {
+      "tieu_de": "CPI ra cao hơn dự kiến. Fed có định tăng lãi suất mạnh hơn?",
+      "doan": [
+        "Đây là con số cả thị trường chờ từ đầu tuần, và kết quả không mấy tích cực.",
+        "CPI tháng 10 của Mỹ tăng <b>0,4%</b> so với tháng trước, dự báo chỉ 0,3%. Lạm phát lõi (tức đã bỏ giá xăng và thực phẩm) tăng <b>0,3%</b>, dự báo 0,2%.",
+        "Phía Fed phản ứng khá nhanh. Thống đốc Fed Christopher Waller nói ông ủng hộ tăng lãi suất ở cuộc họp 8–9/12, và nếu lạm phát lõi giữ từ 0,3%/tháng trở lên thì nên cân nhắc tăng <b>0,5 điểm phần trăm</b> một lần.",
+        "Nói nôm na: thị trường gần như đã mặc định Fed tăng lãi suất trong tháng 12, chỉ còn bàn là tăng bao nhiêu. Theo CME FedWatch, khả năng tăng 0,5 điểm vào khoảng 15%."
+      ],
+      "nguon": "BLS, CNBC",
+      "ngay_nguon": "10/11",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "tieu_de": "Lợi suất trái phiếu Mỹ chạm 5%, vàng giảm gần 3%",
+      "doan": [
+        "Mỗi khi lạm phát cao hơn dự kiến, trái phiếu thường là nơi phản ứng đầu tiên, và hôm qua cũng vậy.",
+        "Lợi suất trái phiếu Mỹ 10 năm có lúc chạm <b>5%</b>, kỳ hạn 2 năm tăng mạnh nhất trong khoảng 19 tháng. Đồng USD mạnh lên khoảng 0,7%.",
+        "Vàng cũng chịu áp lực, giảm khoảng <b>2,8%</b> về quanh 4.020 USD/oz. Chứng khoán Mỹ giảm nhẹ: S&P 500 mất 0,38%, Nasdaq mất 0,74%.",
+        "Hiểu đơn giản: khi trái phiếu Mỹ đã trả lãi gần 5%/năm, những tài sản không trả lãi như vàng hay BTC thường kém hấp dẫn hơn trong những phiên như thế này."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "10/11",
+      "url": "https://www.cnbc.com/2026/11/10/nvidia-wachtell-lipton-huang-affair.html"
+    },
+    {
+      "tieu_de": "BTC xuống dưới 73K, hơn 200 triệu USD bị thanh lý",
+      "doan": [
+        "Như nhiều lần trước, khung giờ công bố CPI lại là lúc thị trường biến động mạnh.",
+        "Chỉ vài phút sau khi số liệu được công bố, BTC xuống dưới <b>73.000 USD</b>, thấp nhất kể từ 20/8. ETH cũng về quanh 2.050 USD.",
+        "Khoảng <b>200 triệu USD</b> vị thế bị thanh lý chỉ trong vài phút, phần lớn là lệnh long. Tổng thanh lý cả ngày giữa các nguồn dữ liệu còn chênh nhau, nên chưa có con số thống nhất.",
+        "Tuần này còn PPI và nhiều quan chức Fed phát biểu. Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat"
+    },
+    {
+      "tieu_de": "Sàn lớn nhất thế giới ngừng chuyển tiền với sàn bị Mỹ cáo buộc rửa tiền",
+      "doan": [
+        "Vụ FinCEN tuần trước giờ đã bắt đầu lan sang các sàn khác.",
+        "Nhắc lại: FinCEN (cơ quan chống rửa tiền của Bộ Tài chính Mỹ) vừa xếp một sàn giao dịch nước ngoài vào diện \"mối lo ngại chính về rửa tiền\", nói dễ hiểu là bị đưa vào \"sổ đen\", với cáo buộc sàn này xử lý ít nhất <b>16 tỷ USD</b> giao dịch đáng ngờ.",
+        "Giờ thì sàn giao dịch lớn nhất thế giới đã thông báo <b>từ chối mọi lệnh chuyển tiền</b> sang sàn đó. Tiền chuyển từ sàn đó về sẽ bị giữ lại để kiểm tra, tài khoản liên quan có thể bị hạn chế.",
+        "Đáng chú ý, lệnh của FinCEN còn chưa có hiệu lực, nhưng các sàn lớn đã chủ động dừng trước để tránh rủi ro.",
+        "Anh em đang có tài sản ở sàn này nên theo dõi thông báo chính thức, và cẩn trọng với các tin nhắn tự xưng hỗ trợ rút tiền."
+      ],
+      "nguon": "Decrypt",
+      "ngay_nguon": "10/11",
+      "url": "https://decrypt.co/382926/binance-halts-mexc-transfers-as-fincen-cuts-exchange-off-from-us-financial-system"
+    },
+    {
+      "tieu_de": "Phố Wall chuẩn bị làm stablecoin?",
+      "doan": [
+        "Một tin chưa được xác nhận nhưng đáng để theo dõi.",
+        "Theo Bloomberg dẫn nguồn giấu tên, Goldman Sachs, Citi và nhiều ngân hàng lớn đã cam kết khoảng <b>270 triệu USD</b> trong 5 năm cho một liên doanh stablecoin, bắt đầu với stablecoin USD. Các ngân hàng <b>chưa lên tiếng</b>.",
+        "Nếu được xác nhận, đây sẽ là bước đi đáng chú ý của các ngân hàng truyền thống vào mảng stablecoin."
+      ],
+      "nguon": "CoinDesk (dẫn Bloomberg)",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/business/2026/11/10/goldman-sachs-citi-among-banks-said-to-commit-usd270-million-to-stablecoin-venture"
+    }
+  ],
+  "lich": [
+    [
+      "Cả ngày",
+      "Mỹ nghỉ lễ Cựu chiến binh: thị trường trái phiếu đóng cửa"
+    ],
+    [
+      "12/11 20:30",
+      "Số đơn trợ cấp thất nghiệp lần đầu của Mỹ"
+    ],
+    [
+      "13/11 20:30",
+      "PPI Mỹ tháng 10"
+    ]
+  ],
+  "gio_so_lieu": "08:00"
+}

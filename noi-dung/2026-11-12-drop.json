@@ -1,0 +1,69 @@
+{
+  "ngay_iso": "2026-11-12",
+  "gio": "08:30",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Ghế CEO Nvidia lung lay, Goldman đổi dự báo về Fed, còn dòng tiền thì vẫn chưa quay lại crypto",
+  "mo_dau": "Thị trường crypto vừa có một ngày đi ngang khá trầm, trong khi Phố Wall lại sôi động hơn hẳn. Chart không có nhiều thay đổi, nhưng những câu chuyện quanh nó thì có: từ chiếc ghế của Jensen Huang, dự báo mới của Goldman Sachs cho tới quyết định của MSCI với các doanh nghiệp nắm giữ nhiều BTC nhất.",
+  "tin": [
+    {
+      "tieu_de": "Ghế CEO của Jensen Huang đang lung lay?",
+      "doan": [
+        "Câu chuyện Nvidia vẫn chưa dừng lại, và tối qua còn nóng hơn.",
+        "Theo Wall Street Journal, hội đồng quản trị Nvidia đang chuẩn bị <b>bãi nhiệm CEO Jensen Huang</b> và có thể họp ngay trong tuần này. Tin xuất hiện chỉ vài phút sau khi New York Times đưa tin về mối quan hệ giữa ông Huang và một phó chủ tịch của chính Nvidia.",
+        "Cổ phiếu Nvidia giảm khoảng <b>8–9%</b> trong giao dịch ngoài giờ. Trên Quốc hội Mỹ, một số nghị sĩ đã kêu gọi ông từ chức, còn các ủy ban Hạ viện đề nghị ông ra điều trần trước ngày 18/11.",
+        "Nvidia chưa bình luận. Với vị trí đầu tàu của làn sóng AI, mọi diễn biến tại Nvidia đang được cả thị trường tài chính theo dõi sát."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "11/11",
+      "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-affair-employee.html"
+    },
+    {
+      "tieu_de": "Goldman Sachs đổi dự báo: Fed tăng lãi suất hai lần?",
+      "doan": [
+        "Sau con số CPI đầu tuần, đến lượt các ngân hàng lớn điều chỉnh kịch bản.",
+        "Goldman Sachs giờ dự báo Fed tăng lãi suất ở <b>cả cuộc họp tháng 12 và tháng 3</b> năm sau. Ngân hàng chưa nêu cụ thể mức tăng mỗi lần.",
+        "Nói nôm na: kỳ vọng về một giai đoạn tiền rẻ đang lùi xa hơn, và đây là bối cảnh anh em nên nắm khi theo dõi thị trường trong những tuần tới."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "11/11",
+      "url": "https://www.cnbc.com/video/2026/11/11/goldman-now-sees-fed-interest-rate-hike-at-december-march-meetings.html"
+    },
+    {
+      "tieu_de": "Chứng khoán hồi, nhưng dòng tiền vẫn chưa quay lại crypto",
+      "doan": [
+        "Trong khi chứng khoán Mỹ hồi phục, BTC lại đứng ngoài cuộc chơi.",
+        "Sau cú giảm về 72.700 USD vì CPI, BTC đi ngang quanh 74.000 USD, ETH quanh 2.050 USD. Khoảng <b>725 triệu USD</b> vị thế phái sinh bị thanh lý trong 24 giờ.",
+        "ETF spot BTC có <b>phiên rút ròng thứ tư liên tiếp</b>, khoảng 95 triệu USD trong phiên 10/11. Theo The Block, tổng cung stablecoin cũng giảm 14,2 tỷ USD, mức co lại lớn nhất kể từ thị trường gấu năm 2022.",
+        "Decrypt mô tả BTC lúc này như đang \"chạy khi cạn nhiên liệu\": ít tiền mới vào, trong khi dòng tiền cũ tiếp tục rút ra. Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "11/11",
+      "url": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
+    },
+    {
+      "tieu_de": "MSCI gạch tên, còn Deutsche Bank thì bước vào",
+      "doan": [
+        "Hai tin về giới định chế, nhưng theo hai hướng ngược nhau.",
+        "MSCI, đơn vị xây dựng nhiều bộ chỉ số lớn trên thế giới, quyết định <b>loại hai doanh nghiệp niêm yết nắm giữ nhiều BTC nhất</b> khỏi các chỉ số của mình trong đợt cơ cấu tháng 11. Khi một cổ phiếu rời chỉ số, các quỹ mô phỏng chỉ số đó thường phải điều chỉnh danh mục theo.",
+        "Ở chiều ngược lại, Deutsche Bank chính thức triển khai dịch vụ lưu ký tài sản số sau khoảng 5 năm chuẩn bị."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "11/11",
+      "url": "https://www.theblock.co/latest"
+    }
+  ],
+  "lich": [
+    [
+      "20:30",
+      "Số đơn trợ cấp thất nghiệp lần đầu của Mỹ"
+    ],
+    [
+      "17/11 20:30",
+      "PPI Mỹ tháng 10"
+    ],
+    [
+      "18–19/11",
+      "Dự kiến gặp gỡ Trump – Tập Cận Bình tại APEC"
+    ]
+  ]
+}

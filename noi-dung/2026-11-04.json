@@ -1,0 +1,78 @@
+{
+  "so": "002",
+  "ngay_iso": "2026-11-04",
+  "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · TIN TRONG NƯỚC",
+    "tieu_de": "Thông tư 165: <hl>chuẩn công bố thông tin</hl> cho sàn",
+    "sapo": "Bộ Tài chính ban hành quy định về báo cáo và công bố thông tin cho thị trường tài sản mã hóa thí điểm, <b>có hiệu lực từ 18/12/2026</b>.",
+    "than": "Sàn được cấp phép phải báo cáo giao dịch hằng ngày cho UBCKNN và <b>công bố niêm yết, hủy niêm yết trước ít nhất 7 ngày</b>. Dữ liệu định danh của từng người dùng không bị công bố.",
+    "nguon": "Thời báo Tài chính Việt Nam",
+    "nguon_url": "https://thoibaotaichinhvietnam.vn/huong-dan-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa-206318.html",
+    "hop": {
+      "nhan": "THÔNG TƯ 165/2026/TT-BTC",
+      "dong": [
+        [
+          "Hiệu lực",
+          "18/12/2026",
+          true
+        ],
+        [
+          "Báo cáo hằng ngày",
+          "trước 15:00",
+          false
+        ],
+        [
+          "Báo cáo sự cố",
+          "trong 24 giờ",
+          false
+        ]
+      ],
+      "ghi": "Ký ngày 31/10/2026, hướng dẫn Nghị quyết 05/2025/NQ-CP."
+    }
+  },
+  "chu_y": [
+    {
+      "tieu_de": "JOLTS Mỹ <hl>tăng 333 nghìn</hl> việc làm trống",
+      "mo_ta": "Số việc làm trống tháng 9 lên <b>7,523 triệu</b>; số vụ cho nghỉ việc thấp nhất 1,5 năm.",
+      "nguon": "BLS",
+      "url": "https://www.axios.com/2026/11/03/jolts-labor-market-ai-jobs"
+    },
+    {
+      "tieu_de": "ETF spot BTC <hl>rút ròng 514 triệu USD</hl> từ đầu tháng",
+      "mo_ta": "Hai phiên đầu tháng 11 lần lượt <b>−398,6 và −115,6 triệu USD</b>.",
+      "nguon": "Farside Investors",
+      "url": "https://farside.co.uk/btc/"
+    },
+    {
+      "tieu_de": "ETF spot ETH <hl>ít nhất 5 phiên</hl> rút ròng liên tiếp",
+      "mo_ta": "Phiên 3/11 ghi nhận <b>−85,3 triệu USD</b>.",
+      "nguon": "Farside Investors",
+      "url": "https://farside.co.uk/eth/"
+    }
+  ],
+  "etf": {
+    "phien": "2026-11-03"
+  },
+  "lich": [
+    [
+      "Sáng",
+      "Kết quả bầu cử giữa kỳ Mỹ"
+    ],
+    [
+      "20:15",
+      "Việc làm ADP T10"
+    ],
+    [
+      "22:00",
+      "ISM dịch vụ Mỹ T10"
+    ]
+  ],
+  "goc": {
+    "so": "7 ngày",
+    "nhan": "BÁO TRƯỚC NIÊM YẾT",
+    "loi": "Thông tư 165 đưa chuẩn công bố thông tin của sàn tài sản mã hóa đến gần thị trường chứng khoán. Giá trị lớn nhất với người dùng là <b>minh bạch có thời hạn rõ ràng</b>."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, Thời báo Tài chính, BLS."
+}

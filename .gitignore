@@ -1,0 +1,20 @@
+# Không bao giờ đưa token lên GitHub
+.env
+.env.*
+# File sinh ra khi chạy
+xuat/
+__pycache__/
+mau-anh/_*
+*.pyc
+# Trang tải tạm khi rà tin
+p.html
+p.xml
+*.tmp.html
+# Chỉ giữ trên máy
+brand/
+mau-anh/
+du-lieu/
+dung_anh.py
+xuat_anh.py
+cloud/HUONG-DAN.md
+noi-dung/mau-*.json

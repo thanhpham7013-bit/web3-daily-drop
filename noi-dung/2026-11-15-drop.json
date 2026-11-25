@@ -1,0 +1,62 @@
+{
+  "ngay_iso": "2026-11-15",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "BTC lập đáy mới giữa cuối tuần, cổ đông lớn lên tiếng về ghế CEO Nvidia, còn ba cường quốc thì sắp ngồi chung bàn",
+  "mo_dau": "Cuối tuần thường là lúc thị trường lặng sóng, nhưng lần này thì không. Đà giảm kéo sang cả ngày thứ Bảy, và bên cạnh chart còn có vài chuyện đáng để anh em theo dõi: dòng tiền ETF sau một tuần nữa bị rút, lá thư gửi hội đồng quản trị Nvidia và một cuộc gặp chưa từng có tiền lệ ở Thâm Quyến.",
+  "tin": [
+    {
+      "tieu_de": "BTC về vùng 63K, thấp nhất ba tháng. Cuối tuần có gì khác?",
+      "doan": [
+        "Chứng khoán nghỉ, nhưng thị trường crypto thì không có ngày nghỉ, và thứ Bảy vừa rồi là một ngày khá nặng nề.",
+        "Theo CoinDesk, BTC có lúc chạm <b>63.400 USD</b>, mức thấp nhất trong ba tháng, giảm khoảng 7% kể từ lúc chứng khoán Mỹ đóng cửa hôm thứ Sáu. Tính trong 7 ngày, BTC mất khoảng <b>15,6%</b>, còn ETH mất khoảng <b>21,2%</b>.",
+        "Đáng chú ý, dữ liệu quyền chọn do CoinDesk dẫn cho thấy BTC và ETH đang ở trạng thái \"gamma âm\". Hiểu đơn giản: các bên tạo lập thị trường phải mua bán theo chiều giá để phòng hộ, nên biến động dễ bị khuếch đại theo cả hai hướng.",
+        "Con số thanh lý khoảng 2 tỷ USD đang được chia sẻ trong cộng đồng hiện chưa được xác nhận. Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "14/11",
+      "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst"
+    },
+    {
+      "tieu_de": "ETF BTC: tuần thứ hai liên tiếp bị rút hơn 1 tỷ USD",
+      "doan": [
+        "Số liệu phiên thứ Sáu mà bản tin hôm qua còn chờ nay đã có, và chuỗi rút ròng vẫn chưa dừng.",
+        "Phiên 13/11, các quỹ ETF spot BTC tại Mỹ bị rút ròng khoảng <b>185 triệu USD</b>, phiên âm thứ bảy liên tiếp. Cả tuần, con số là <b>1,07 tỷ USD</b>; cộng với tuần trước thành khoảng 2,35 tỷ USD, mức rút hai tuần lớn nhất kể từ đầu tháng 6.",
+        "Phía ETF ETH có một điểm sáng nhỏ: phiên 13/11 vào ròng khoảng 2,4 triệu USD, chấm dứt chuỗi sáu phiên bị rút. Tuy vậy tính cả tuần, các quỹ này vẫn bị rút gần <b>399 triệu USD</b>."
+      ],
+      "nguon": "The Block, Cointelegraph",
+      "ngay_nguon": "14/11",
+      "url": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337"
+    },
+    {
+      "tieu_de": "Jensen Huang rời ghế chưa lâu, cổ đông lớn đã muốn để ngỏ đường về",
+      "doan": [
+        "Chuyện ở Nvidia mà anh em theo dõi cả tuần vừa có thêm một diễn biến.",
+        "Theo CNBC, hai nhà đầu tư lớn là Brad Gerstner (quỹ Altimeter, nắm số cổ phiếu trị giá gần <b>1,9 tỷ USD</b>) và Gavin Baker (quỹ Atreides) đã gửi thư cho hội đồng quản trị Nvidia. Họ đề nghị tìm CEO mới theo một quy trình chậm, thận trọng và giữ khả năng ông Huang quay lại.",
+        "Lá thư không đòi phục chức ngay, và hội đồng quản trị chưa phản hồi. Trong lúc đó, một bản kiến nghị ủng hộ ông Huang tự công bố đã có hơn <b>100.000 chữ ký</b>, gồm hơn 5.000 nhân viên Nvidia.",
+        "Nvidia sẽ công bố kết quả kinh doanh quý 3 vào rạng sáng 18/11 giờ Việt Nam, lần báo cáo đầu tiên dưới thời CEO tạm quyền."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "14/11",
+      "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html"
+    },
+    {
+      "tieu_de": "Trump, Tập Cận Bình và Putin sắp họp ba bên lần đầu tiên",
+      "doan": [
+        "Một tin địa chính trị đáng để anh em ghi vào lịch tuần tới.",
+        "Theo Al Jazeera dẫn thông báo của Nhà Trắng, Tổng thống Mỹ Donald Trump, Chủ tịch Trung Quốc Tập Cận Bình và Tổng thống Nga Vladimir Putin sẽ có cuộc gặp ba bên <b>đầu tiên</b> bên lề hội nghị APEC ở Thâm Quyến trong tuần tới. Ngày họp cụ thể chưa được công bố.",
+        "Nội dung dự kiến gồm kiểm soát vũ khí hạt nhân và chiến sự Iran. Vấn đề là kỳ vọng đang được đặt khá thấp: quan chức Mỹ nói không dự kiến có thỏa thuận nào được ký."
+      ],
+      "nguon": "Al Jazeera",
+      "ngay_nguon": "14/11",
+      "url": "https://www.aljazeera.com/news/2026/11/14/trump-xi-and-putin-to-hold-first-three-way-summit-in-china"
+    }
+  ],
+  "lich": [
+    ["Hôm nay", "Chủ nhật: chứng khoán và trái phiếu nghỉ, crypto vẫn giao dịch"],
+    ["16/11 09:00", "Trung Quốc: sản xuất công nghiệp, bán lẻ tháng 10"],
+    ["17/11 20:30", "Doanh số bán lẻ Mỹ tháng 10"],
+    ["18/11 rạng sáng", "Nvidia công bố kết quả kinh doanh quý 3"],
+    ["19/11 02:00", "Biên bản cuộc họp gần nhất của Fed"]
+  ]
+}

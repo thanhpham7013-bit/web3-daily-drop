@@ -1,0 +1,60 @@
+{
+  "ngay_iso": "2026-11-17",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Phố Wall đỏ phiên thứ ba, Nvidia chốt chuyện ghế CEO, còn một sàn phái sinh thì phải khóa lệnh rút",
+  "mo_dau": "Crypto có một ngày tương đối lặng sau cuối tuần nhiều sóng gió, nhưng chứng khoán Mỹ thì không được như vậy. Tin đáng chú ý hôm nay nằm ở cả hai phía: từ phiên bán tháo của nhóm cổ phiếu AI, thông điệp của tân Chủ tịch Fed cho tới một sự cố bảo mật mà anh em dùng khóa API nên đọc kỹ.",
+  "tin": [
+    {
+      "tieu_de": "Phố Wall giảm phiên thứ ba liên tiếp. Nvidia có đưa ông Huang trở lại?",
+      "doan": [
+        "Chốt phiên thứ Hai, S&P 500 giảm <b>1,92%</b>, Nasdaq giảm <b>2,49%</b>, Dow Jones mất gần 740 điểm. Cổ phiếu Nvidia giảm thêm khoảng <b>4,1%</b>, xuống mức thấp nhất trong 52 tuần và đã mất gần 24% chỉ trong tháng 11.",
+        "Về chiếc ghế CEO, CNBC dẫn nguồn thạo tin cho biết hội đồng quản trị <b>không cân nhắc</b> đưa ông Jensen Huang trở lại, đang chọn công ty tìm kiếm CEO mới và đã thuê một hãng luật để điều tra. Thông tin này trái với tin của Financial Times hôm trước và Nvidia chưa có thông cáo chính thức.",
+        "Kết quả kinh doanh quý 3 của Nvidia sẽ được công bố rạng sáng thứ Tư 18/11 giờ Việt Nam. Anh em chú ý theo dõi."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "16/11",
+      "url": "https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html"
+    },
+    {
+      "tieu_de": "Tân Chủ tịch Fed nói về AI, nhưng không hé lộ gì về lãi suất",
+      "doan": [
+        "Phát biểu tại một hội nghị ở Fed San Francisco, Chủ tịch Fed Kevin Warsh nói kinh tế Mỹ đang ở \"điểm bản lề\", và AI có thể tạo ra một cú sốc với ngành dịch vụ giống như hàng hóa Trung Quốc từng làm với ngành sản xuất: giá dịch vụ giảm nhưng việc làm cũng bị ảnh hưởng.",
+        "Ông không đưa ra kết luận nào về lãi suất. Cùng ngày, dầu Brent giảm khoảng <b>3,5%</b> về quanh 92 USD/thùng, còn lợi suất trái phiếu Mỹ 10 năm hạ nhẹ nhưng vẫn trên <b>5,1%</b>.",
+        "Hiểu đơn giản: câu hỏi Fed sẽ làm gì ở cuộc họp tháng 12 vẫn để ngỏ."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "16/11",
+      "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html"
+    },
+    {
+      "tieu_de": "Pháp lý Mỹ: phái sinh trên blockchain được mở cửa, ngân hàng crypto thì chưa",
+      "doan": [
+        "Trong cùng một ngày, anh em theo dõi pháp lý ở Mỹ nhận hai tin trái chiều. Tin thứ nhất: CFTC (cơ quan quản lý phái sinh của Mỹ) đã chấp thuận cho hai doanh nghiệp vận hành sàn phái sinh kèm trung tâm thanh toán bù trừ chạy trên blockchain, tức việc khớp lệnh và thanh toán được ghi nhận trên chuỗi. Chủ tịch CFTC gọi đây là \"cột mốc quan trọng\".",
+        "Tin thứ hai: Tòa án Tối cao Mỹ <b>từ chối xem xét</b> đơn của một ngân hàng chuyên về crypto muốn được mở tài khoản trực tiếp tại Fed. Phán quyết trước đó vì vậy được giữ nguyên, tức Fed có quyền quyết định cấp hay không.",
+        "Nói nôm na: hạ tầng giao dịch trên blockchain đang được chấp nhận dần, còn cánh cửa vào hệ thống của Fed thì vẫn do Fed quyết."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "16/11",
+      "url": "https://www.theblock.co/news/regulation/2026-11-16-supreme-court-rejects-custodia-banks-bid-for-fed-master-account-441376"
+    },
+    {
+      "tieu_de": "Một sàn phái sinh phi tập trung khóa toàn bộ lệnh rút sau khi mất hơn 10 triệu USD",
+      "doan": [
+        "Theo CoinDesk, một sàn phái sinh phi tập trung đã tạm ngừng toàn bộ lệnh rút tiền sau khi khoảng <b>10,4 triệu USD</b> bị rút khỏi hợp đồng của sàn và nhanh chóng được đổi sang ETH. Có ước tính thiệt hại lên tới 15,5 triệu USD, nhưng <b>chưa được sàn xác nhận</b>.",
+        "Vấn đề là, theo phía sàn, hợp đồng thông minh không bị xâm phạm. Nguyên nhân là khóa API (chuỗi mã cho phép phần mềm đặt lệnh thay chủ tài khoản) của một tài khoản tạo lập thị trường bị lộ.",
+        "Sàn cho biết dự kiến mở lại việc rút tiền sớm; đến lúc bản tin lên chưa kiểm được đã mở hay chưa. Bài học cho anh em: khóa API cũng cần được giữ kỹ như mật khẩu, chỉ cấp đúng quyền cần dùng và xóa những khóa không còn dùng."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "16/11",
+      "url": "https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit"
+    }
+  ],
+  "lich": [
+    ["20:30", "Doanh số bán lẻ Mỹ tháng 10"],
+    ["21:10", "Thống đốc Fed Christopher Waller phát biểu"],
+    ["18/11 rạng sáng", "Nvidia công bố kết quả kinh doanh quý 3"],
+    ["19/11 02:00", "Biên bản cuộc họp gần nhất của Fed"],
+    ["19/11", "Lãnh đạo Mỹ, Trung Quốc, Nga gặp nhau bên lề APEC tại Thâm Quyến"]
+  ]
+}

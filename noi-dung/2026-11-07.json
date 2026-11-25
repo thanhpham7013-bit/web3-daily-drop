@@ -1,0 +1,74 @@
+{
+  "so": "005",
+  "ngay_iso": "2026-11-07",
+  "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · VĨ MÔ",
+    "tieu_de": "Việc làm Mỹ tháng 10 <hl>vượt xa dự báo</hl>",
+    "sapo": "Bảng lương phi nông nghiệp tăng 165.000, <b>gần gấp ba mức consensus</b> khoảng 65.000; tỷ lệ thất nghiệp giảm còn 4,1%.",
+    "than": "Sau báo cáo, lợi suất trái phiếu Mỹ đi lên và thị trường nâng xác suất Fed tăng lãi suất tại cuộc họp ngày 9/12 lên <b>trên 77%</b>. BTC có lúc xuống quanh 75.400 USD trước khi đóng phiên gần 75.750 USD.",
+    "nguon": "BLS",
+    "nguon_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "hop": {
+      "nhan": "VIỆC LÀM MỸ · T10",
+      "dong": [
+        [
+          "Việc làm mới (NFP)",
+          "+165.000",
+          true
+        ],
+        [
+          "Tỷ lệ thất nghiệp",
+          "4,1%",
+          false
+        ],
+        [
+          "Lương theo giờ (YoY)",
+          "+3,1%",
+          false
+        ]
+      ],
+      "ghi": "Consensus khoảng +65.000. Nguồn: BLS, CoinDesk."
+    }
+  },
+  "chu_y": [
+    {
+      "tieu_de": "Bộ Tài chính Mỹ <hl>cô lập một sàn nước ngoài</hl>",
+      "mo_ta": "FinCEN cáo buộc sàn này xử lý <b>ít nhất 16 tỷ USD</b> giao dịch bất hợp pháp; lệnh có hiệu lực sau 30 ngày.",
+      "nguon": "U.S. Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0685"
+    },
+    {
+      "tieu_de": "Lợi suất 10 năm Mỹ <hl>lên 4,864%</hl>",
+      "mo_ta": "Lợi suất 2 năm ở <b>4,522%</b> sau báo cáo việc làm.",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/06/treasury-yields-inch-lower-as-investors-look-ahead-to-key-jobs-data-.html"
+    },
+    {
+      "tieu_de": "Phố Wall <hl>hồi phục một phần</hl>",
+      "mo_ta": "Nasdaq tăng <b>1,1%</b> phiên 6/11, sau phiên giảm 5,5% hôm trước.",
+      "nguon": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/06/live-updates-nasdaq-100-futures-rally-points-to-stock-market-respite"
+    }
+  ],
+  "etf": {
+    "phien": "2026-11-06"
+  },
+  "lich": [
+    [
+      "10/11",
+      "CPI Mỹ T10 (20:30)"
+    ],
+    [
+      "13/11",
+      "PPI Mỹ T10 (20:30)"
+    ]
+  ],
+  "goc": {
+    "so": "+165k",
+    "nhan": "VIỆC LÀM MỚI",
+    "loi": "Thị trường lao động mạnh hơn dự kiến làm tăng khả năng Fed thắt chặt thêm. Với tài sản rủi ro, <b>lợi suất trái phiếu và đồng USD</b> là hai biến số cần theo dõi sát trong những tuần tới."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, BLS, U.S. Treasury, CNBC, CoinDesk."
+}

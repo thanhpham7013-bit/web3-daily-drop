@@ -1,0 +1,65 @@
+{
+  "ngay_iso": "2026-11-14",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "BTC rời mốc quen thuộc, lạm phát Mỹ chưa chịu hạ nhiệt, còn dòng tiền ETF thì đổi chiều",
+  "mo_dau": "Thị trường khép lại tuần giao dịch bằng thêm một đêm đỏ, và lần này sắc đỏ đậm hơn hẳn những phiên trước. Giá chỉ là một phần của câu chuyện: phía sau còn có một con số lạm phát cao nhất bốn năm, thông điệp mới từ Fed và một cột mốc không mấy vui của các quỹ ETF.",
+  "tin": [
+    {
+      "tieu_de": "BTC xuống dưới 70K lần đầu từ tháng 8. Chuyện gì đã xảy ra?",
+      "doan": [
+        "Mốc 70.000 USD mà anh em theo dõi cả tuần đã không giữ được.",
+        "BTC có lúc về quanh <b>67.770 USD</b>, thấp nhất kể từ 19/8, còn ETH chạm vùng 1.900 USD. Theo CoinDesk dẫn dữ liệu CoinGlass, khoảng <b>1,64 tỷ USD</b> vị thế phái sinh bị thanh lý trong 24 giờ, gần 89% là lệnh long.",
+        "Lý do được nhắc tới nhiều nhất là đồng USD: chỉ số đô la vượt 103, cao nhất kể từ tháng 4/2025, khi thị trường nghiêng hẳn về khả năng Fed nâng lãi suất trong tháng 12. Dư âm từ việc CEO Nvidia rời ghế cũng chưa lắng.",
+        "Đáng chú ý, một số chuyên gia còn cho rằng thương vụ IPO của Anthropic (được đặt mua gấp khoảng 6 lần) đang hút bớt tiền khỏi các tài sản dễ bán như BTC. Đây mới là nhận định, chưa phải dữ kiện đã kiểm chứng.",
+        "Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "13/11",
+      "url": "https://www.coindesk.com/markets/2026/11/13/bitcoin-hits-12-week-low-as-dollar-rallies-on-interest-rate-outlook-liquidations-top-usd1-6-billion"
+    },
+    {
+      "tieu_de": "PPI thấp hơn dự báo, vì sao thị trường vẫn không vui?",
+      "doan": [
+        "Con số anh em chờ tối qua thoạt nhìn có vẻ dễ chịu, nhưng đọc kỹ thì chưa hẳn.",
+        "PPI tháng 10 của Mỹ (chỉ số giá sản xuất, tức giá hàng hóa khi rời nhà máy) tăng <b>0,3%</b> so với tháng trước, thấp hơn mức dự báo 0,4%. Vấn đề là so với cùng kỳ năm ngoái, PPI vẫn tăng <b>6,5%</b>, cao nhất kể từ tháng 11/2022.",
+        "Phía Fed cũng chưa có tín hiệu nhẹ tay. Chủ tịch Fed Chicago Austan Goolsbee nói trên CNBC rằng Fed \"còn việc phải làm\" với lạm phát. Theo CME FedWatch, thị trường gần như đã mặc định Fed tăng lãi suất 0,25 điểm phần trăm ở cuộc họp 8–9/12.",
+        "Phố Wall đóng cửa trái chiều: S&P 500 giảm 0,4%, Nasdaq giảm 0,91%, Dow Jones nhích 0,1%. Lợi suất trái phiếu Mỹ 10 năm vẫn trên <b>5%</b>.",
+        "Nói nôm na: giá sản xuất tăng chậm lại một chút trong tháng, nhưng mặt bằng lạm phát vẫn cao, nên câu chuyện lãi suất chưa thay đổi."
+      ],
+      "nguon": "BLS, CNBC",
+      "ngay_nguon": "13/11",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+      "tieu_de": "ETF BTC chuyển sang âm tính từ đầu năm, nhưng các tổ chức lớn chưa rời đi",
+      "doan": [
+        "Dòng tiền ETF vừa chạm một cột mốc mà ít anh em mong đợi.",
+        "Theo CoinDesk dẫn dữ liệu SoSoValue, tính từ đầu năm 2026 các quỹ ETF spot BTC tại Mỹ đã chuyển sang <b>rút ròng khoảng 1,56 tỷ USD</b>. Để dễ so sánh: năm 2025 các quỹ này hút ròng hơn 21 tỷ USD, năm 2024 là hơn 35 tỷ USD.",
+        "Phiên 12/11 là phiên rút ròng thứ sáu liên tiếp. Số liệu phiên 13/11 chưa được công bố tại thời điểm soạn bản tin.",
+        "Ở chiều ngược lại, báo cáo nắm giữ quý 3 cho thấy JPMorgan giữ khoảng <b>540 triệu USD</b> chứng chỉ quỹ ETF BTC lớn nhất thị trường, tăng 9,6% so với quý trước. Lưu ý đây là số liệu chốt cuối tháng 9, chưa phản ánh đợt giảm vừa rồi."
+      ],
+      "nguon": "CoinDesk, The Block",
+      "ngay_nguon": "13/11",
+      "url": "https://www.coindesk.com/markets/2026/11/13/bitcoin-etfs-are-now-down-over-usd1-5-billion-in-net-outflows-for-the-year"
+    },
+    {
+      "tieu_de": "Thượng viện Mỹ chốt ngày điều trần nhân sự SEC",
+      "doan": [
+        "Tin pháp lý hôm qua nối tiếp chuyện đề cử mà anh em đã đọc ở bản tin trước.",
+        "Theo CoinDesk, Ủy ban Ngân hàng Thượng viện Mỹ đã lên lịch điều trần ngày <b>19/11</b> cho hai ứng viên ủy viên SEC, chỉ một ngày sau khi danh sách đề cử được công bố. Hai đề cử cho CFTC thì chưa có lịch.",
+        "Hiểu đơn giản: SEC hiện chỉ còn hai ủy viên, nên việc bổ sung người quyết định khá nhiều đến tốc độ ra các quy định về tài sản số trong thời gian tới."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "13/11",
+      "url": "https://www.coindesk.com/policy/2026/11/13/u-s-senate-banking-committee-races-toward-hearing-on-new-sec-nominations"
+    }
+  ],
+  "lich": [
+    ["Cuối tuần", "Thị trường chứng khoán và trái phiếu nghỉ, crypto vẫn giao dịch"],
+    ["17/11 20:30", "Doanh số bán lẻ Mỹ tháng 10"],
+    ["18/11 rạng sáng", "Nvidia công bố kết quả kinh doanh quý 3"],
+    ["19/11 02:00", "Biên bản cuộc họp gần nhất của Fed"],
+    ["19/11", "Thượng viện Mỹ điều trần hai đề cử ủy viên SEC"]
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "ngay_iso": "2026-11-10",
+  "gio": "07:00",
+  "tieu_de_lon": "Phố Wall hồi mạnh, dầu lao dốc, định chế lớn tiếp tục tiến vào crypto",
+  "mo_dau": "Kỳ vọng vào đàm phán Mỹ – Iran giúp chứng khoán bật tăng, còn BTC đi ngang. Ở hậu trường, giới định chế và doanh nghiệp lớn có nhiều động thái đáng chú ý. Tối nay, tâm điểm là CPI Mỹ.",
+  "tin": [
+    {
+      "tieu_de": "Dầu giảm gần 6%, Phố Wall tăng hơn 2%: chuyện gì vừa xảy ra?",
+      "doan": [
+        "Ngày 9/11, Tổng thống Trump nói khả năng Mỹ tấn công Iran là <b>rất thấp</b> nếu đàm phán về hạt nhân và eo biển Hormuz có tiến triển.",
+        "Thị trường phản ứng ngay: dầu Brent mất <b>5,85%</b> còn 92,57 USD/thùng, S&P 500 tăng 2,35%, Nasdaq tăng 2,74%.",
+        "Điểm lạc nhịp là Nvidia: cổ phiếu giảm <b>4,2%</b>, về mức đóng cửa thấp nhất từ ngày 7/4, sau khi CEO Jensen Huang thừa nhận ngoại tình và hội đồng quản trị mở cuộc điều tra độc lập. BTC cũng kết thúc phiên Mỹ giảm khoảng 1,1%."
+      ],
+      "nguon": "Reuters",
+      "ngay_nguon": "09/11",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/10/stocks-jump-as-oil-tumbles-nvidia-falls-amid-internal-probe"
+    },
+    {
+      "tieu_de": "Tài chính truyền thống tiến thêm một bước vào crypto",
+      "doan": [
+        "OCC, cơ quan quản lý ngân hàng Mỹ, cấp <b>giấy phép ngân hàng ủy thác quốc gia chính thức</b> cho đơn vị lưu ký của một sàn crypto lớn tại Mỹ. Đơn vị này được giữ tài sản số cho khách hàng nhưng không được nhận tiền gửi hay cho vay.",
+        "Cùng ngày, Bloomberg đưa tin Sở Giao dịch Chứng khoán New York chọn một blockchain công khai để thanh toán giao dịch cổ phiếu token hóa."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "09/11",
+      "url": "https://www.coindesk.com/policy/2026/11/09/coinbase-gets-full-u-s-trust-charter-from-federal-banking-regulator"
+    },
+    {
+      "tieu_de": "Doanh nghiệp nắm giữ BTC: bên mua, bên bán",
+      "doan": [
+        "Doanh nghiệp niêm yết nắm giữ nhiều BTC nhất thế giới mua thêm <b>1.036 BTC</b> (khoảng 81,9 triệu USD) trong tuần 2–8/11, nâng tổng lượng nắm giữ lên 850.364 BTC.",
+        "Ở chiều ngược lại, một công ty đào BTC niêm yết tại Mỹ cho biết đã bán <b>13.597 BTC</b>, khoảng 1,1 tỷ USD, sau quý III để trả các khoản vay thế chấp bằng BTC."
+      ],
+      "nguon": "SEC (báo cáo 8-K)",
+      "ngay_nguon": "09/11",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001507605/000150760526000026/q326shareholderletter.htm"
+    },
+    {
+      "tieu_de": "Tối nay 20:30: CPI Mỹ lên sóng",
+      "doan": [
+        "Cục Thống kê Lao động Mỹ công bố CPI tháng 10 lúc <b>20:30 giờ Việt Nam</b>. Consensus của Reuters: +0,3% so với tháng trước, lạm phát lõi +0,2%.",
+        "Theo Reuters ngày 9/11, hợp đồng tương lai đang định giá khoảng <b>84% khả năng</b> Fed tăng lãi suất tại cuộc họp tháng 12.",
+        "Khung giờ công bố dữ liệu lạm phát thường biến động mạnh, kể cả ở thị trường crypto. Anh em nào dùng đòn bẩy nên kiểm soát rủi ro kỹ trong khung giờ này."
+      ],
+      "nguon": "BLS",
+      "ngay_nguon": "lịch công bố",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "tieu_de": "Nhóm hacker sàn lớn tự tạo memecoin để rửa tiền",
+      "doan": [
+        "Elliptic cho biết nhóm có liên hệ với Triều Tiên đứng sau vụ hack khoảng 6,3 tỷ USD một sàn giao dịch lớn đang <b>tự phát hành memecoin</b> để chuyển một phần tài sản đánh cắp qua các pool thanh khoản.",
+        "Giao dịch vẫn được ghi trên blockchain, nhưng cách làm này khiến việc truy vết phức tạp hơn."
+      ],
+      "nguon": "Elliptic",
+      "ngay_nguon": "09/11",
+      "url": "https://www.elliptic.co/blog"
+    }
+  ],
+  "lich": [
+    [
+      "16:00",
+      "Waller (Fed) phát biểu"
+    ],
+    [
+      "20:30",
+      "CPI Mỹ tháng 10"
+    ],
+    [
+      "11/11 03:30",
+      "Bowman (Fed) phát biểu"
+    ]
+  ]
+}

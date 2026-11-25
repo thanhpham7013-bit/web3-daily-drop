@@ -1,0 +1,62 @@
+{
+  "ngay_iso": "2026-11-18",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Nvidia trả lời Phố Wall bằng con số, quan chức Fed nhắc chuyện tăng lãi suất, còn hacker thì nhắm vào thao tác dán địa chỉ ví",
+  "mo_dau": "Crypto gần như đứng yên trong biên độ hẹp suốt 24 giờ qua, trong khi chứng khoán Mỹ có thêm một phiên đỏ. Những tin đáng chú ý nhất hôm nay nằm ở xung quanh: từ bản báo cáo được chờ nhất mùa này, phát biểu mới của một quan chức Fed, dòng tiền của các quỹ ETF cho tới một vụ tấn công mà anh em hay chuyển tiền nên đọc kỹ.",
+  "tin": [
+    {
+      "tieu_de": "Phố Wall đỏ phiên thứ tư. Nvidia báo cáo quý 3 ra sao khi không còn ông Huang?",
+      "doan": [
+        "Chốt phiên thứ Ba, Dow Jones giảm <b>1,6%</b>, S&P 500 giảm <b>1%</b>, Nasdaq giảm 0,7%. Đây là phiên giảm thứ tư liên tiếp của S&P 500, và Dow Jones đóng cửa ở mức thấp nhất kể từ tháng 6.",
+        "Sau giờ đóng cửa, Nvidia công bố kết quả quý 3, kỳ báo cáo đầu tiên kể từ khi ông Jensen Huang rời ghế CEO. Doanh thu đạt <b>115,8 tỷ USD</b>, cao hơn mức giới phân tích dự báo khoảng 109 tỷ. Công ty dự kiến doanh thu quý tới khoảng <b>130 tỷ USD</b>, cũng cao hơn dự báo.",
+        "Về chiếc ghế CEO, theo CNBC, Chủ tịch hội đồng quản trị cho biết hội đồng không có ý định đưa ông Huang trở lại; giám đốc tài chính đang tạm quyền điều hành.",
+        "Cổ phiếu Nvidia tăng trong phiên ngoài giờ, hợp đồng tương lai các chỉ số Mỹ cũng nhích lên theo. Anh em theo dõi chứng khoán Mỹ có thể chú ý phiên tối nay."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "17/11",
+      "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
+    },
+    {
+      "tieu_de": "Một quan chức Fed: có thể cần thêm vài lần tăng lãi suất",
+      "doan": [
+        "Chuyện lãi suất Mỹ tiếp tục được nhắc tới. Chủ tịch Fed St. Louis Alberto Musalem nói kinh tế Mỹ nhiều khả năng cần \"vài lần tăng lãi suất\" từ nay đến mùa xuân 2027. Lãi suất của Fed hiện ở mức 3,75–4%.",
+        "Đáng chú ý, ông Musalem không có quyền bỏ phiếu trong các cuộc họp chính sách cho tới năm 2028, nên đây là quan điểm cá nhân chứ chưa phải quyết định của Fed.",
+        "Theo CME FedWatch, thị trường đang đặt hơn <b>90%</b> khả năng Fed tăng 0,25 điểm phần trăm ở cuộc họp ngày 8–9/12. Lợi suất trái phiếu Mỹ 10 năm vẫn quanh <b>5,1%</b>.",
+        "Biên bản cuộc họp gần nhất của Fed sẽ được công bố lúc 02:00 sáng thứ Năm giờ Việt Nam. Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "17/11",
+      "url": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html"
+    },
+    {
+      "tieu_de": "ETF BTC dứt chuỗi 7 phiên bị rút tiền, ngân hàng Mỹ hé lộ lượng nắm giữ",
+      "doan": [
+        "Theo CoinDesk, trong phiên thứ Hai các quỹ ETF BTC giao ngay tại Mỹ ghi nhận tiền vào ròng <b>7,9 triệu USD</b>. Con số nhỏ, nhưng đã chấm dứt chuỗi 7 phiên liên tiếp bị rút ròng. Số liệu phiên thứ Ba đến lúc bản tin lên chưa kiểm được.",
+        "Cùng lúc, các báo cáo danh mục quý 3 gửi cơ quan quản lý Mỹ cho thấy Wells Fargo nắm khoảng <b>2,35 tỷ USD</b> chứng chỉ của quỹ ETF BTC lớn nhất tại thời điểm 30/9, tăng mạnh so với khoảng 812 triệu USD ở cuối quý 2.",
+        "Hiểu đơn giản: đây là ảnh chụp tại ngày 30/9 và bao gồm cả phần ngân hàng giữ hộ khách hàng, nên không phản ánh vị thế hiện tại sau đợt giảm của tháng 11."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "17/11",
+      "url": "https://www.coindesk.com/markets/2026/11/17/bitcoin-remains-penned-in-near-usd64-000-even-as-etf-outflow-streak-ends"
+    },
+    {
+      "tieu_de": "Dán địa chỉ ví xong, anh em đã chắc đó vẫn là ví của mình?",
+      "doan": [
+        "Một câu chuyện bảo mật đáng để anh em chú ý. Theo CoinDesk, kẻ tấn công đã lợi dụng lỗ hổng ở một nhà cung cấp công cụ cho website để chèn mã độc vào trang của <b>178 tổ chức</b>, trong đó có 32 ngân hàng, công ty tài chính và 6 doanh nghiệp crypto.",
+        "Vấn đề là đoạn mã này âm thầm <b>đổi địa chỉ ví</b> ngay trong ô nhập và trong bộ nhớ tạm, tức thứ anh em dán ra có thể không còn là thứ vừa sao chép. Nó còn tìm cách lấy số thẻ và dữ liệu đăng nhập.",
+        "Số tiền chảy về ví kẻ tấn công ghi nhận được đến nay mới khoảng 7.000 USD, tổng thiệt hại chưa rõ. Nhà cung cấp cho biết đã gỡ mã độc và vá lỗi.",
+        "Bài học khá đơn giản: sau khi dán, anh em so lại vài ký tự đầu và cuối của địa chỉ ví trước khi bấm chuyển."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "17/11",
+      "url": "https://www.coindesk.com/tech/2026/11/17/hackers-planted-crypto-stealing-code-on-178-organizations-sites-including-hsbc-bbc-and-ledger"
+    }
+  ],
+  "lich": [
+    ["19:30", "Thống đốc Fed Christopher Waller trả lời phỏng vấn"],
+    ["20:30", "Số nhà khởi công và giấy phép xây dựng tại Mỹ tháng 10"],
+    ["19/11 02:00", "Biên bản cuộc họp gần nhất của Fed"],
+    ["19/11 20:30", "Số đơn trợ cấp thất nghiệp lần đầu của Mỹ"]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ngay_iso": "2026-11-21",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Phố Wall khép lại một tuần đáng quên, quỹ ETF Bitcoin lớn nhất lập kỷ lục buồn, còn Hồng Kông thì muốn siết thêm luật chơi",
+  "mo_dau": "Thị trường bước vào cuối tuần sau một đêm thứ Sáu bán tháo mạnh, từ cổ phiếu công nghệ cho tới BTC và ETH. Ngoài chart vẫn còn vài chuyện đáng đọc: từ cổ phiếu chip lớn nhất thế giới, dòng tiền rời các quỹ ETF, đường đi của số tiền bị đánh cắp trong vụ hack sàn cho tới một dự luật mới ở châu Á.",
+  "tin": [
+    {
+      "tieu_de": "Nasdaq có tuần tệ nhất từ 2020. Điều gì đã kéo Phố Wall xuống?",
+      "doan": [
+        "Nếu phiên thứ Năm đã đỏ thì phiên thứ Sáu còn nặng hơn anh em ạ.",
+        "Theo số liệu của AP, S&P 500 giảm <b>3,7%</b>, Nasdaq giảm <b>5,3%</b>, Dow Jones giảm 1,9%. Tính cả tuần, Nasdaq mất khoảng 10%, và theo CNBC đây là tuần tệ nhất của chỉ số này kể từ tháng 3/2020.",
+        "Tâm điểm là Nvidia: cổ phiếu giảm khoảng <b>14%</b> trong phiên, tuần giảm thứ bảy liên tiếp, chuỗi dài nhất từ năm 2008. CNBC dẫn Reuters cho biết SEC (Ủy ban Chứng khoán Mỹ) đang xem xét vấn đề kế toán của hãng; chi tiết này chưa được hãng xác nhận.",
+        "Đáng chú ý, S&P 500 và Dow Jones giờ đều thấp hơn đỉnh trên 10%, mức mà giới tài chính gọi là \"vùng điều chỉnh\". Chỉ số đo mức lo ngại của thị trường (VIX) vượt 30, cao nhất từ tháng 3."
+      ],
+      "nguon": "CNBC, AP",
+      "ngay_nguon": "20/11",
+      "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+    },
+    {
+      "tieu_de": "BTC mất mốc 60.000 USD, quỹ ETF lớn nhất bị rút kỷ lục trong một ngày",
+      "doan": [
+        "Crypto đi ngang gần hết ngày thứ Sáu, rồi giảm nhanh khi Phố Wall mở cửa.",
+        "Theo CoinDesk, BTC xuống dưới <b>60.000 USD</b> lần đầu kể từ đầu tháng 7, rạng sáng nay có lúc về sát 57.800 USD. ETH có lúc xuống dưới 1.600 USD.",
+        "Số lệnh bị thanh lý trong 24 giờ giữa các nguồn còn chênh nhau: CoinDesk dẫn CoinGlass ghi nhận hơn <b>1,5 tỷ USD</b>, một nguồn khác lấy số sớm hơn thì ghi khoảng 727 triệu USD, phần lớn là lệnh long.",
+        "Về dòng tiền, theo The Block, phiên 19/11 các quỹ ETF BTC giao ngay tại Mỹ bị rút ròng <b>582,2 triệu USD</b>. Riêng quỹ lớn nhất bị rút 541,1 triệu USD, mức cao nhất trong một ngày kể từ khi quỹ ra đời. Số liệu phiên 20/11 đến lúc bản tin lên chưa có.",
+        "Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk, The Block",
+      "ngay_nguon": "20/11",
+      "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play"
+    },
+    {
+      "tieu_de": "Vụ hack sàn lớn nhất thế giới: tiền bị đánh cắp đang được tẩu tán nhanh hơn",
+      "doan": [
+        "Một diễn biến mới trong vụ hack mà anh em đã theo dõi suốt tuần này.",
+        "Theo The Block dẫn công ty phân tích Elliptic, ít nhất <b>2.310 BTC</b> (khoảng 149 triệu USD) đã được đưa qua công cụ trộn tiền, và khoảng 90% diễn ra chỉ từ thứ Ba tuần này. Nói nôm na: trộn tiền là cách gộp nhiều giao dịch vào nhau để che dấu vết dòng tiền.",
+        "Cũng theo Elliptic, khoảng <b>2,35 tỷ USD</b> vẫn nằm trong các ví liên quan tới vụ trộm, còn 2,85 tỷ USD đã bị đóng băng.",
+        "Thông tin này hiện mới có một nguồn đưa chi tiết. Anh em nên cẩn trọng với các tin nhắn, đường link tự xưng hỗ trợ bồi thường hay khôi phục tài sản."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "20/11",
+      "url": "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758"
+    },
+    {
+      "tieu_de": "Hồng Kông muốn môi giới, tư vấn và lưu ký crypto đều phải có giấy phép",
+      "doan": [
+        "Trong lúc dự luật crypto của Mỹ còn kẹt, một trung tâm tài chính châu Á lại đi thêm một bước.",
+        "Theo CoinDesk, hôm qua chính quyền Hồng Kông công bố dự luật sửa đổi về dịch vụ tài sản ảo. Theo đó, các đơn vị môi giới, tư vấn đầu tư, quản lý tài sản và lưu ký tài sản ảo sẽ phải xin giấy phép hoặc đăng ký với cơ quan quản lý chứng khoán.",
+        "Dự luật sẽ được đưa ra Hội đồng Lập pháp đọc lần đầu vào ngày <b>2/12</b>, tức chưa thành luật.",
+        "Hiểu đơn giản: không chỉ sàn giao dịch, mà cả những bên giữ hộ và tư vấn tài sản số cho khách cũng đang dần được đưa vào khuôn khổ quản lý."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "20/11",
+      "url": "https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians"
+    }
+  ],
+  "lich": [
+    ["Cuối tuần", "Chứng khoán Mỹ nghỉ, không có số liệu dòng tiền ETF mới"],
+    ["23/11 21:45", "PMI sơ bộ tháng 11 của Mỹ"],
+    ["24/11 22:00", "Niềm tin tiêu dùng Mỹ tháng 11"],
+    ["25/11 20:30", "GDP quý 3 (ước tính lần 2) và PCE tháng 10 của Mỹ"]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "so": "003", "ngay_iso": "2026-11-05", "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · THỊ TRƯỜNG",
+    "tieu_de": "BTC trở lại <hl>trên 80.000 USD</hl> sau bầu cử Mỹ",
+    "sapo": "Thị trường phản ứng với kết quả bầu cử giữa kỳ, khi Đảng Dân chủ giành <b>đa số ở cả hai viện</b> Quốc hội Mỹ.",
+    "than": "BTC tăng khoảng 3,5% trong phiên 4/11 (giờ Mỹ), ETH tăng gần 6%. Đi kèm nhịp tăng là khoảng <b>469 triệu USD vị thế phái sinh bị thanh lý</b> trên toàn thị trường.",
+    "nguon": "The Block", "nguon_url": "https://www.theblock.co/news/markets/2026-11-04-bitcoin-price-midterm-elections-binance-hack-recovery-433030",
+    "hop": {
+      "nhan": "PHIÊN 4/11 (GIỜ MỸ)",
+      "dong": [["BTC", "~80.500 USD", false], ["ETH", "~2.433 USD", false], ["Thanh lý", "~469 triệu USD", true]],
+      "ghi": "Số liệu theo The Block, chiều 4/11 giờ Mỹ."
+    }
+  },
+  "chu_y": [
+    {"tieu_de": "ETF spot BTC và ETH <hl>hút ròng trở lại</hl>", "mo_ta": "Phiên 4/11 chấm dứt chuỗi rút: BTC <b>+74,6</b>, ETH <b>+53 triệu USD</b>.", "nguon": "Farside Investors", "url": "https://farside.co.uk/btc/"},
+    {"tieu_de": "Dự luật CLARITY <hl>thêm bất định</hl>", "mo_ta": "Dự luật cấu trúc thị trường crypto từng thất bại ở Thượng viện với tỷ lệ <b>49-50</b> hồi tháng 9.", "nguon": "CNBC", "url": "https://www.cnbc.com/make-it/2026/11/04/democrats-congress-crypto-regulation-clarity-act.html"},
+    {"tieu_de": "Thông tư 165 <hl>hiệu lực từ 18/12</hl>", "mo_ta": "Sàn thí điểm phải <b>báo cáo sự cố công nghệ trong 24 giờ</b>.", "nguon": "Thời báo Tài chính Việt Nam", "url": "https://thoibaotaichinhvietnam.vn/huong-dan-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa-206318.html"}
+  ],
+  "etf": {"phien": "2026-11-04"},
+  "lich": [["19:00", "Ngân hàng Anh quyết định lãi suất"], ["20:30", "Năng suất lao động Mỹ Q3"], ["20:30", "Trợ cấp thất nghiệp Mỹ"]],
+  "goc": {
+    "so": "469 tr",
+    "nhan": "USD BỊ THANH LÝ",
+    "loi": "Khi một sự kiện vĩ mô lớn ra cùng lúc với vị thế đòn bẩy dày, <b>biến động thường bị khuếch đại</b> vượt xa mức tác động của bản tin. Dữ liệu thanh lý vì vậy là thước đo hữu ích để đánh giá độ căng của thị trường phái sinh."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, The Block, CNBC."
+}

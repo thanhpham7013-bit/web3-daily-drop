@@ -1,0 +1,44 @@
+{
+  "ngay_iso": "2026-11-10",
+  "gio": "15:00",
+  "tieu_de_lon": "[TEST] CPI Mỹ tối nay, cuộc chiến pháp lý quanh hợp đồng vĩnh cửu cổ phiếu, ví ETH 11 năm suýt dính bẫy",
+  "mo_dau": "Chiều nay thị trường khá trầm, mọi ánh mắt đổ dồn về CPI Mỹ lúc 20:30. Bên cạnh đó là một vụ kiện đáng chú ý ở Mỹ và một bài học an toàn ví rất thực tế.",
+  "tin": [
+    {
+      "tieu_de": "CPI tháng 10: bài kiểm tra lớn của tối nay",
+      "doan": [
+        "Mỹ công bố CPI tháng 10 lúc <b>20:30 giờ Việt Nam</b>. Theo consensus của Dow Jones, CPI chung dự kiến tăng <b>0,3%</b> so với tháng trước (tháng 9: 0,6%), CPI lõi tăng 0,2% (tháng 9: 0,3%).",
+        "Lần này không có số liệu so với cùng kỳ năm trước do ảnh hưởng của đợt chính phủ Mỹ đóng cửa năm 2025. Sau CPI còn PPI ngày 13/11, biên bản họp Fed ngày 18/11 và PCE ngày 25/11.",
+        "Khung giờ công bố dữ liệu lạm phát thường biến động mạnh. Anh em dùng đòn bẩy nên kiểm soát rủi ro kỹ."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/markets/2026/11/10/bitcoin-faces-u-s-cpi-test-as-analysts-warn-inflation-relief-may-not-be-enough"
+    },
+    {
+      "tieu_de": "Ai quản hợp đồng vĩnh cửu cổ phiếu: CFTC hay SEC?",
+      "doan": [
+        "Một hiệp hội có Cboe và Citadel Securities là thành viên đã kiện CFTC ra tòa liên bang, đòi hủy quyết định cho phép niêm yết <b>hợp đồng tương lai vĩnh cửu trên cổ phiếu Mỹ</b>. Lập luận của họ: đây là sản phẩm hoán đổi dựa trên chứng khoán, thuộc thẩm quyền của SEC.",
+        "Ở phía ngược lại, <b>sáu công ty</b> crypto và giao dịch, trong đó có Jump Trading và DRW, đã xin nộp ý kiến ủng hộ CFTC. Kết quả vụ kiện sẽ ảnh hưởng tới việc sản phẩm kiểu perp quen thuộc của dân crypto có được mở rộng sang cổ phiếu tại Mỹ hay không."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "10/11",
+      "url": "https://www.theblock.co/news/regulation/2026-11-10-coinbase-kalshi-payward-back-cftc-perps-436971"
+    },
+    {
+      "tieu_de": "Ví ETH 11 năm tuổi suýt dính bẫy đầu độc địa chỉ",
+      "doan": [
+        "Một ví nhận ETH từ khối genesis năm 2015 vừa chuyển thử <b>0,05 ETH</b>. Chỉ trong 3 phút, hai địa chỉ giả có ký tự đầu cuối giống hệt đã gửi giao dịch bụi vào ví, một địa chỉ gửi tới 43 lần, chờ chủ ví sao chép nhầm từ lịch sử giao dịch.",
+        "Chủ ví thử thêm một lần rồi mới chuyển <b>2.154,94 ETH</b> (khoảng 4,6 triệu USD) tới đúng địa chỉ.",
+        "Bài học cho anh em: luôn kiểm tra đủ địa chỉ nhận, không sao chép từ lịch sử giao dịch, và chuyển thử số nhỏ trước khi chuyển lớn."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/tech/2026/11/10/an-11-year-old-ethereum-wallet-moved-usd4-6-million-and-dodged-a-scam-set-up-in-minutes"
+    }
+  ],
+  "lich": [
+    ["20:30", "CPI Mỹ tháng 10"],
+    ["11/11 03:30", "Bowman (Fed) phát biểu"]
+  ]
+}

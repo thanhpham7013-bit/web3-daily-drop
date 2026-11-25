@@ -1,0 +1,78 @@
+{
+  "so": "007",
+  "ngay_iso": "2026-11-09",
+  "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · VĨ MÔ",
+    "tieu_de": "Tuần của CPI: <hl>thị trường chờ 10/11</hl>",
+    "sapo": "CPI Mỹ tháng 10 công bố lúc 20:30 thứ Ba, khi thị trường đang định giá <b>gần 79% khả năng Fed tăng lãi suất</b> tháng 12.",
+    "than": "Báo cáo việc làm mạnh tuần trước đã đẩy kỳ vọng thắt chặt lên cao. Bản CPI sẽ là dữ liệu lạm phát lớn cuối cùng trước cuộc họp ngày 9/12, nên <b>chênh lệch so với consensus</b> có thể tạo biến động mạnh.",
+    "nguon": "Cointelegraph",
+    "nguon_url": "https://cointelegraph.com/markets/btc-price-nvidia-volatility-three-things-bitcoin-this-week",
+    "hop": {
+      "nhan": "TRƯỚC GIỜ CPI",
+      "dong": [
+        [
+          "CPI T10",
+          "10/11, 20:30",
+          true
+        ],
+        [
+          "Xác suất tăng 0,25 điểm",
+          "78,8%",
+          false
+        ],
+        [
+          "Việc làm T10",
+          "+165.000",
+          false
+        ]
+      ],
+      "ghi": "Xác suất theo CME FedWatch; việc làm theo BLS."
+    }
+  },
+  "chu_y": [
+    {
+      "tieu_de": "Nasdaq <hl>4 tuần giảm liên tiếp</hl>",
+      "mo_ta": "Chỉ số mất <b>gần 5%</b> trong tuần qua.",
+      "nguon": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/btc-price-nvidia-volatility-three-things-bitcoin-this-week"
+    },
+    {
+      "tieu_de": "ETF spot BTC <hl>âm từ đầu năm</hl>",
+      "mo_ta": "Tuần 2–6/11 rút ròng <b>1,28 tỷ USD</b>, lớn nhất từ cuối tháng 6.",
+      "nguon": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"
+    },
+    {
+      "tieu_de": "ETF spot ETH <hl>6 tuần rút ròng</hl> liên tiếp",
+      "mo_ta": "Tổng rút ròng từ đầu năm khoảng <b>406 triệu USD</b>.",
+      "nguon": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"
+    }
+  ],
+  "etf": {
+    "phien": "2026-11-06"
+  },
+  "lich": [
+    [
+      "20:40",
+      "Bowman (Fed) phát biểu"
+    ],
+    [
+      "10/11",
+      "Waller (Fed) phát biểu (16:00)"
+    ],
+    [
+      "10/11",
+      "CPI Mỹ T10 (20:30)"
+    ]
+  ],
+  "goc": {
+    "so": "78,8%",
+    "nhan": "FED TĂNG LÃI SUẤT",
+    "loi": "Khi kỳ vọng đã được định giá ở mức cao, phản ứng của thị trường thường phụ thuộc vào <b>mức chênh giữa số thực tế và consensus</b> hơn là bản thân con số. Lợi suất, USD và tài sản rủi ro thường điều chỉnh ngay sau giờ công bố."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, CME FedWatch, Cointelegraph, The Block, BLS."
+}

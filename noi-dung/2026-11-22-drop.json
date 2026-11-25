@@ -1,0 +1,62 @@
+{
+  "ngay_iso": "2026-11-22",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Bitcoin chạm đáy hai năm rồi bật lại, tàu dầu trúng đạn ở eo Hormuz, còn ông Trump thì nhắm tới lãi suất thẻ tín dụng",
+  "mo_dau": "Thị trường vừa có một ngày thứ Bảy rung lắc mạnh: rơi sâu buổi sáng, hồi dần về đêm. Chứng khoán Mỹ nghỉ cuối tuần nhưng tin thì không nghỉ: từ cú quay đầu của BTC, căng thẳng mới trên tuyến vận chuyển dầu quan trọng nhất thế giới, hai vụ tấn công hạ tầng crypto cho tới một đề xuất đáng chú ý từ Nhà Trắng.",
+  "tin": [
+    {
+      "tieu_de": "BTC về sát 55.000 USD rồi hồi hơn 9%. Chuyện gì đã xảy ra?",
+      "doan": [
+        "Anh em nào theo dõi chart hôm qua chắc đã có một ngày khá căng.",
+        "Theo CoinDesk, BTC có lúc chạm <b>55.130 USD</b>, thấp nhất kể từ tháng 9/2024, rồi hồi hơn 9% và lấy lại mốc 60.000 USD trong đêm. ETH cũng có lúc giảm hơn 10% trước khi hồi lại.",
+        "CoinDesk dẫn dữ liệu CoinGlass cho biết khoảng <b>2,4 tỷ USD</b> vị thế bị thanh lý trong 24 giờ tính tới lúc giá chạm đáy, phần lớn là lệnh long.",
+        "Các quỹ ETF BTC giao ngay tại Mỹ bị rút ròng khoảng <b>1,1 tỷ USD</b> trong tuần, chưa gồm số liệu phiên thứ Sáu của quỹ lớn nhất. Đây vẫn là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "21/11",
+      "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open"
+    },
+    {
+      "tieu_de": "Hai vụ tấn công tàu chở dầu gần eo Hormuz chỉ trong một ngày",
+      "doan": [
+        "Điểm nóng Trung Đông lại có diễn biến mới ngay trong ngày nghỉ.",
+        "Theo CNBC dẫn Reuters, cơ quan an toàn hàng hải của Anh ghi nhận một tàu chở dầu vừa rời eo Hormuz bị vật thể lạ bắn trúng đuôi tàu, cách cảng Khasab của Oman <b>11 hải lý</b>. Vụ thứ hai trúng buồng máy, cách Khasab 17 hải lý. Không có thương vong, và chưa rõ hai vụ có cùng một tàu hay không.",
+        "Hải quân Iran nói một tàu dầu bốc cháy do trúng thủy lôi; thông tin này Reuters <b>chưa kiểm chứng được</b>.",
+        "Hiểu đơn giản: eo Hormuz là cửa ngõ của một phần lớn lượng dầu đi đường biển trên thế giới, nên anh em quan tâm vĩ mô có thể để ý tin này khi thị trường dầu mở cửa lại."
+      ],
+      "nguon": "CNBC (dẫn Reuters)",
+      "ngay_nguon": "21/11",
+      "url": "https://www.cnbc.com/2026/11/21/two-tanker-attacks-reported-near-omans-khasab-ukmto-says.html"
+    },
+    {
+      "tieu_de": "Một ngày, hai giao thức chuyển tài sản xuyên chuỗi bị tấn công",
+      "doan": [
+        "Trong lúc mọi ánh mắt dồn vào giá, mảng bảo mật cũng có một ngày không yên.",
+        "Theo The Block và CoinDesk, một giao thức hoán đổi xuyên chuỗi bị rút khoảng <b>4,86 triệu USD</b> gồm ETH và stablecoin, tức toàn bộ số dư ở kho tài sản trên mạng Ethereum. Giao dịch mang chữ ký hợp lệ nên nghi vấn là lộ khóa ký; nguyên nhân chưa được xác nhận. Dự án đã tạm dừng nạp, rút, hoán đổi.",
+        "Cũng theo The Block, cầu nối của một dự án khác nghi bị khai thác khoảng <b>1 triệu USD</b>, khiến hai sàn lớn của Hàn Quốc tạm dừng nạp rút token liên quan. Vụ này mới có một nguồn đưa tin.",
+        "Anh em hay chuyển tài sản giữa các chuỗi nên theo dõi thông báo chính thức của dự án và cẩn trọng với các đường link tự xưng hỗ trợ hoàn tiền."
+      ],
+      "nguon": "The Block, CoinDesk",
+      "ngay_nguon": "21/11",
+      "url": "https://www.theblock.co/news/defi/2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4-86-million-from-vault-with-suspected-key-compromise-444804"
+    },
+    {
+      "tieu_de": "Ông Trump muốn áp trần lãi suất thẻ tín dụng 10%",
+      "doan": [
+        "Theo AP, hôm thứ Bảy Tổng thống Trump nói trên Fox News rằng ông sẽ làm việc với phe Dân chủ ở Quốc hội để giới hạn lãi suất thẻ tín dụng ở mức <b>10%</b>. Hiện lãi suất thẻ phổ biến ở Mỹ vào khoảng 22%, trên tổng dư nợ khoảng <b>1.230 tỷ USD</b>.",
+        "Đáng chú ý, đây mới là phát biểu, chưa có dự luật cụ thể. Nguồn thu từ lãi thẻ của các ngân hàng Mỹ là phần liên quan trực tiếp, anh em có thể để ý thêm khi Phố Wall mở cửa lại."
+      ],
+      "nguon": "AP (qua Yahoo Finance)",
+      "ngay_nguon": "21/11",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-vows-democrats-cap-credit-175433927.html"
+    }
+  ],
+  "lich": [
+    ["Hôm nay", "Chủ nhật, không có số liệu kinh tế lớn"],
+    ["23/11 21:45", "PMI sơ bộ tháng 11 của Mỹ"],
+    ["24/11 22:00", "Niềm tin tiêu dùng Mỹ tháng 11"],
+    ["25/11 20:30", "GDP quý 3 (ước tính lần 2) và PCE tháng 10 của Mỹ"],
+    ["26/11", "Mỹ nghỉ Lễ Tạ ơn, chứng khoán đóng cửa"]
+  ]
+}

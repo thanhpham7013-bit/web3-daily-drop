@@ -1,0 +1,68 @@
+{
+  "ngay_iso": "2026-11-11",
+  "gio": "07:00",
+  "tieu_de_lon": "CPI nóng, Fed phát tín hiệu tăng lãi suất, BTC về thấp nhất gần 3 tháng",
+  "mo_dau": "Lạm phát Mỹ tháng 10 cao hơn dự báo, lợi suất trái phiếu bật mạnh và USD tăng giá. Vàng, chứng khoán và crypto cùng chịu sức ép. Trong khi đó, các ngân hàng lớn được cho là đang rót thêm tiền vào stablecoin.",
+  "tin": [
+    {
+      "tieu_de": "CPI vượt dự báo: Fed tính tăng lãi suất mạnh hơn?",
+      "doan": [
+        "Tối 10/11, Cục Thống kê Lao động Mỹ công bố CPI tháng 10 tăng <b>0,4%</b> so với tháng trước, dự báo là 0,3%. Lạm phát lõi tăng <b>0,3%</b>, dự báo 0,2%.",
+        "Cùng ngày, Thống đốc Fed Christopher Waller nói ủng hộ tăng lãi suất ở cuộc họp 8–9/12, và nếu lạm phát lõi từ 0,3% mỗi tháng trở lên thì nên cân nhắc mức tăng <b>0,5 điểm phần trăm</b>. Chủ tịch Fed Dallas Lorie Logan cũng muốn tăng thêm.",
+        "Theo CME FedWatch, thị trường gần như chắc chắn Fed tăng lãi suất tháng 12; khả năng tăng 0,5 điểm phần trăm vào khoảng 15%."
+      ],
+      "nguon": "BLS, CNBC",
+      "ngay_nguon": "10/11",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+      "tieu_de": "Lợi suất 10 năm chạm 5%, vàng mất gần 3%",
+      "doan": [
+        "Lợi suất trái phiếu Mỹ kỳ hạn 10 năm tăng khoảng 12 điểm cơ bản, có lúc chạm <b>5%</b>; kỳ hạn 2 năm tăng mạnh nhất khoảng 19 tháng. Chỉ số USD tăng khoảng 0,7%.",
+        "Vàng giao ngay giảm khoảng <b>2,8%</b> về quanh 4.020 USD/oz. S&P 500 giảm 0,38%, Nasdaq giảm 0,74%.",
+        "Nvidia giảm thêm khoảng 5,5% sau khi hội đồng quản trị thuê hãng luật Wachtell Lipton điều tra vụ việc liên quan CEO Jensen Huang. Các thông tin về yếu tố an ninh trong vụ việc vẫn chỉ là cáo buộc, chưa được xác nhận."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "10/11",
+      "url": "https://www.cnbc.com/2026/11/10/nvidia-wachtell-lipton-huang-affair.html"
+    },
+    {
+      "tieu_de": "BTC xuống dưới 73.000 USD, đòn bẩy bị quét",
+      "doan": [
+        "Sau số liệu CPI, BTC có lúc xuống dưới <b>73.000 USD</b>, thấp nhất kể từ ngày 20/8. ETH cũng giảm, về quanh 2.050 USD.",
+        "Khoảng <b>200 triệu USD</b> vị thế bị thanh lý chỉ trong vài phút sau giờ công bố, phần lớn là lệnh long. Tổng thanh lý cả ngày chênh nhau giữa các nguồn dữ liệu, nên con số chính xác chưa thống nhất.",
+        "Tuần này còn PPI và nhiều quan chức Fed phát biểu. Anh em dùng đòn bẩy nên đặt dừng lỗ và giảm khối lượng quanh các khung giờ ra tin."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat"
+    },
+    {
+      "tieu_de": "Lệnh FinCEN bắt đầu lan sang các sàn khác",
+      "doan": [
+        "Một sàn giao dịch lớn thông báo <b>từ chối lệnh rút</b> sang một sàn vừa bị FinCEN (cơ quan chống tội phạm tài chính Mỹ) ra lệnh cắt khỏi hệ thống tài chính Mỹ, đồng thời giữ lại tiền nạp từ sàn này để rà soát và có thể hạn chế tài khoản liên quan.",
+        "FinCEN cáo buộc sàn bị nhắm đã xử lý ít nhất <b>16 tỷ USD</b> giao dịch đáng ngờ. Một sàn lớn khác cũng khuyến cáo người dùng không chuyển tiền trực tiếp từ sàn này.",
+        "Anh em đang chuyển tài sản qua lại giữa các sàn nên kiểm tra thông báo của sàn nhận trước khi chuyển, tránh bị giữ tiền."
+      ],
+      "nguon": "Decrypt",
+      "ngay_nguon": "10/11",
+      "url": "https://decrypt.co/382926/binance-halts-mexc-transfers-as-fincen-cuts-exchange-off-from-us-financial-system"
+    },
+    {
+      "tieu_de": "Goldman, Citi rót tiền cho liên doanh stablecoin?",
+      "doan": [
+        "Theo Bloomberg dẫn nguồn giấu tên, Goldman Sachs, Citi cùng nhiều ngân hàng lớn cam kết khoảng <b>270 triệu USD</b> chi phí vận hành 5 năm cho một liên doanh stablecoin. Liên doanh dự kiến phát hành stablecoin USD trước, sau đó đến các đồng tiền G7.",
+        "Tin này <b>chưa được xác nhận</b>: các ngân hàng chưa phản hồi."
+      ],
+      "nguon": "CoinDesk (dẫn Bloomberg)",
+      "ngay_nguon": "10/11",
+      "url": "https://www.coindesk.com/business/2026/11/10/goldman-sachs-citi-among-banks-said-to-commit-usd270-million-to-stablecoin-venture"
+    }
+  ],
+  "lich": [
+    ["Cả ngày", "Mỹ nghỉ lễ Cựu chiến binh: thị trường trái phiếu đóng cửa, chứng khoán vẫn giao dịch"],
+    ["12/11 14:00", "GDP quý III của Anh"],
+    ["12/11 20:30", "Số đơn trợ cấp thất nghiệp lần đầu của Mỹ"],
+    ["13/11 20:30", "PPI Mỹ tháng 10"]
+  ]
+}

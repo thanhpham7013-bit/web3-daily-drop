@@ -1,0 +1,64 @@
+{
+  "ngay_iso": "2026-11-20",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Phố Wall bán tháo đúng ngày đón IPO kỷ lục, một stablecoin lớn bị rút tiền hàng loạt, còn dự luật crypto của Mỹ thì hết cửa trong năm nay?",
+  "mo_dau": "Thị trường vừa có một đêm đỏ trên diện rộng, từ cổ phiếu, vàng cho tới BTC và ETH. Phía sau chart vẫn còn nhiều chuyện đáng đọc: từ ngày chào sàn của thương vụ IPO lớn nhất lịch sử, dòng tiền tỷ đô rời khỏi một stablecoin cho tới câu trả lời khá thẳng của các nghị sĩ Mỹ về dự luật crypto được chờ nhất năm.",
+  "tin": [
+    {
+      "tieu_de": "Dow Jones mất mốc 50.000 đúng ngày Anthropic chào sàn. Chuyện gì đã xảy ra?",
+      "doan": [
+        "Ngày được chờ nhất của Phố Wall năm nay lại kết thúc bằng một phiên bán tháo.",
+        "Theo CNBC, Dow Jones giảm hơn 1.100 điểm (<b>-2,19%</b>), lần đầu đóng cửa dưới 50.000 kể từ tháng 6. S&P 500 giảm 2,02%, phiên giảm thứ sáu liên tiếp. Nasdaq giảm 2,25% dù trong phiên có lúc tăng hơn 2%.",
+        "Cổ phiếu Anthropic mở cửa ở 111,5 USD, cao hơn 34% so với giá IPO, rồi hạ nhiệt và đóng cửa ở <b>97,17 USD</b> (+17%).",
+        "Lý do được nêu khá nhiều: tâm lý hạ nhiệt sau IPO, nghi ngờ về lợi nhuận từ chi tiêu cho AI, và nỗi lo Fed tăng lãi suất. Số liệu trong ngày cũng không giúp gì: chỉ số sản xuất Philly Fed về 6,3 từ 20,9, trong khi giá đầu vào của doanh nghiệp tăng mạnh.",
+        "Vàng cũng giảm mạnh, còn đồng USD lên cao nhất 19 tháng."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "19/11",
+      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html"
+    },
+    {
+      "tieu_de": "BTC về mức thấp nhất từ đầu tháng 7, quỹ ETF tiếp tục bị rút ròng",
+      "doan": [
+        "Crypto không đứng ngoài đợt bán này anh em ạ.",
+        "Theo CoinDesk, rạng sáng nay BTC có lúc về quanh <b>61.800 USD</b>, thấp nhất kể từ đầu tháng 7. Nếu tuần này chốt trong sắc đỏ, đây sẽ là tuần giảm thứ bảy liên tiếp, chuỗi dài thứ hai sau chuỗi 9 tuần của năm 2022.",
+        "Dòng tiền quỹ chưa đổi chiều: theo Farside, phiên 18/11 các quỹ ETF BTC giao ngay tại Mỹ bị rút ròng <b>306,5 triệu USD</b>, quỹ ETF ETH bị rút 39,8 triệu USD. Số liệu phiên 19/11 đến lúc bản tin lên chưa đầy đủ.",
+        "Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk, Farside",
+      "ngay_nguon": "19/11",
+      "url": "https://www.coindesk.com/markets/2026/11/19/live-updates-bitcoin-nears-usd64-000-as-anthropic-s-record-ipo-lifts-tech"
+    },
+    {
+      "tieu_de": "Hơn 1,5 tỷ USD rời quỹ dự trữ của một stablecoin chỉ sau một bản báo cáo",
+      "doan": [
+        "Một câu chuyện cho thấy niềm tin với stablecoin có thể thay đổi nhanh thế nào.",
+        "Theo CoinDesk, một công ty phân tích vừa công bố báo cáo cho rằng khoảng <b>518 triệu USD</b> liên quan tới ví của hacker và ví bị trừng phạt đã đi qua cơ chế đổi tiền của một stablecoin phi tập trung lớn, trong đó gần 102 triệu USD gắn với nhóm hacker Triều Tiên.",
+        "Chỉ trong khoảng một ngày sau đó, hơn <b>1,5 tỷ USD</b> tài sản dự trữ được rút ra, vốn hóa của stablecoin này giảm hơn 30%. Đáng chú ý, giá vẫn giữ quanh mốc 1 USD.",
+        "Phía dự án nói hệ thống vận hành bình thường và phần bị nêu chỉ chiếm khoảng 0,03% tổng khối lượng. Tin này hiện mới có một nguồn đưa, anh em nên chờ thêm thông tin chính thức."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "19/11",
+      "url": "https://www.coindesk.com/business/2026/11/19/sky-s-usds-stablecoin-shrinks-35-as-usd1-5-billion-exits-reserves-after-illicit-finance-report"
+    },
+    {
+      "tieu_de": "Dự luật crypto được chờ nhất năm: cơ hội thông qua \"bằng không\"?",
+      "doan": [
+        "Anh em chờ khung pháp lý rõ ràng ở Mỹ có lẽ phải kiên nhẫn thêm.",
+        "Theo The Block, tại một diễn đàn ở Washington hôm qua, Thượng nghị sĩ Bernie Moreno nói khả năng dự luật cấu trúc thị trường crypto (Clarity Act) được thông qua trong kỳ họp cuối năm là \"bằng không\". Dự luật đã bị kẹt ở Thượng viện từ tháng 9.",
+        "Cùng ngày, Thượng viện điều trần hai ứng viên vào SEC (Ủy ban Chứng khoán Mỹ). Theo CoinDesk, một ứng viên muốn cơ chế miễn trừ cho cổ phiếu token hóa phải đi qua quy trình ban hành quy tắc chính thức, có lấy ý kiến công chúng.",
+        "Hiểu đơn giản: khi luật chưa xong, luật chơi tại Mỹ tiếp tục được định hình qua từng quyết định của các cơ quan quản lý."
+      ],
+      "nguon": "The Block, CoinDesk",
+      "ngay_nguon": "19/11",
+      "url": "https://www.theblock.co/news/regulation/2026-11-19-hill-moreno-blame-delays-missed-clarity-act-window-split-regulators-fill-gap-443615"
+    }
+  ],
+  "lich": [
+    ["15:00", "Đáo hạn quyền chọn BTC và ETH hàng tuần"],
+    ["20:25", "Thống đốc Fed Christopher Waller phát biểu"],
+    ["22:00", "Tâm lý tiêu dùng Mỹ tháng 11, bản cuối (Đại học Michigan)"],
+    ["21/11 00:15", "Thống đốc Fed Lisa Cook phát biểu"]
+  ]
+}

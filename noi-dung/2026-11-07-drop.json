@@ -1,0 +1,38 @@
+{
+  "ngay_iso": "2026-11-07",
+  "gio": "07:00",
+  "tieu_de_lon": "Việc làm Mỹ gây bất ngờ, kỳ vọng Fed tăng lãi suất vượt 77%",
+  "mo_dau": "Dữ liệu việc làm mạnh hơn dự kiến kéo lợi suất trái phiếu Mỹ đi lên, trong khi BTC có lúc về vùng thấp nhất kể từ giữa tháng 9.",
+  "tin": [
+    {
+      "tieu_de": "Việc làm Mỹ tăng gần gấp ba dự báo",
+      "doan": [
+        "Báo cáo tháng 10 cho thấy bảng lương phi nông nghiệp tăng <b>165.000</b>, trong khi dự báo chỉ khoảng 65.000. Tỷ lệ thất nghiệp giảm còn 4,1%, lương theo giờ tăng 3,1% so với cùng kỳ.",
+        "Sau báo cáo, thị trường nâng xác suất Fed tăng lãi suất tại cuộc họp 9/12 lên <b>trên 77%</b>, từ mức trên 66% một ngày trước. Lợi suất trái phiếu Mỹ 10 năm lên 4,864%."
+      ],
+      "nguon": "BLS", "ngay_nguon": "06/11",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "tieu_de": "BTC về vùng thấp nhất từ giữa tháng 9",
+      "doan": [
+        "Trong phiên 6/11, BTC có lúc xuống quanh <b>75.400 USD</b> trước khi đóng phiên gần 75.750 USD.",
+        "Phố Wall hồi một phần sau phiên bán tháo hôm trước: Nasdaq tăng 1,1%, sau khi đã mất 5,5% phiên 5/11.",
+        "Dòng tiền ETF phiên 5/11 tiếp tục âm: ETF spot BTC rút ròng <b>430,2 triệu USD</b>, ETF spot ETH rút ròng 99,9 triệu USD."
+      ],
+      "nguon": "CoinDesk", "ngay_nguon": "06/11",
+      "url": "https://www.coindesk.com/tech/2026/11/06/live-updates-nasdaq-100-futures-rally-points-to-stock-market-respite"
+    },
+    {
+      "tieu_de": "Bộ Tài chính Mỹ ra lệnh cô lập một sàn crypto nước ngoài",
+      "doan": [
+        "FinCEN cáo buộc một sàn giao dịch nước ngoài đã xử lý <b>ít nhất 16 tỷ USD</b> giao dịch bất hợp pháp trong giai đoạn 5/2021 – 5/2026 và ra lệnh cắt sàn này khỏi hệ thống tài chính Mỹ.",
+        "Lệnh có hiệu lực 30 ngày sau khi đăng Công báo Liên bang.",
+        "Đây là lời nhắc về rủi ro pháp lý khi giao dịch trên các nền tảng không được cấp phép tại nơi mình cư trú."
+      ],
+      "nguon": "U.S. Treasury", "ngay_nguon": "06/11",
+      "url": "https://home.treasury.gov/news/press-releases/sb0685"
+    }
+  ],
+  "lich": [["10/11", "CPI Mỹ tháng 10 (20:30)"], ["13/11", "PPI Mỹ tháng 10 (20:30)"]]
+}

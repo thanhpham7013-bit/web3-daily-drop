@@ -1,0 +1,61 @@
+{
+  "ngay_iso": "2026-11-16",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "BTC chạm đáy rồi bật lại, Bộ trưởng Tài chính Mỹ lên tiếng về Nvidia, còn kinh tế Nhật thì gây bất ngờ",
+  "mo_dau": "Thị trường bước vào tuần mới với một nhịp hồi nhẹ sau hai ngày cuối tuần khá căng. Giá đã tạm bớt rung lắc, nhưng chuyện đáng theo dõi thì vẫn còn nhiều: từ tin đồn quanh sàn lớn nhất thế giới, cuộc tranh luận về chiếc ghế CEO Nvidia cho tới con số tăng trưởng vừa công bố sáng nay ở Tokyo.",
+  "tin": [
+    {
+      "tieu_de": "BTC chạm đáy bốn tháng rồi hồi lại. Tin đồn nào vừa bị bác bỏ?",
+      "doan": [
+        "Đà giảm từ thứ Bảy đã kéo sang cả Chủ nhật. Theo The Block, BTC có lúc về quanh <b>62.000 USD</b>, thấp nhất kể từ tháng 7, rồi hồi lên gần 65.000 USD. Tính cả tuần, BTC mất khoảng <b>14%</b>, ETH mất khoảng <b>18%</b>.",
+        "Con số thanh lý mà bản tin hôm qua còn để ngỏ nay đã có dữ liệu: khoảng <b>2,02 tỷ USD</b> vị thế bị đóng trong 24 giờ tính đến tối Chủ nhật, trong đó gần 1,7 tỷ USD là lệnh long. Chỉ số đo tâm lý thị trường xuống còn 10 điểm, vùng \"sợ hãi tột độ\".",
+        "Đáng chú ý, nhà sáng lập sàn giao dịch lớn nhất thế giới đã bác tin đồn rằng sàn này bán tài sản ra thị trường. Đây vẫn là giai đoạn nhiều rủi ro và nhiều tin đồn, anh em nên kiểm tra nguồn trước khi tin."
+      ],
+      "nguon": "The Block, Cointelegraph",
+      "ngay_nguon": "15/11",
+      "url": "https://www.theblock.co/news/markets/2026-11-15-cz-denies-binance-sold-crypto-as-bitcoin-bounces-from-four-month-low-near-62000-440807"
+    },
+    {
+      "tieu_de": "Bộ trưởng Tài chính Mỹ muốn Nvidia thuê CEO từ bên ngoài. Còn ông Huang thì sao?",
+      "doan": [
+        "Câu chuyện Nvidia chưa hạ nhiệt. Theo CNBC, trả lời phỏng vấn hôm Chủ nhật, Bộ trưởng Tài chính Scott Bessent nói Nvidia cần một cuộc \"cải tổ mạnh\" và hội đồng quản trị nên tìm CEO từ bên ngoài công ty. Ông cũng cho rằng các lãnh đạo khác cần được xem xét về việc tuân thủ quy định kiểm soát xuất khẩu chip.",
+        "Ở chiều ngược lại, Financial Times đưa tin ông Jensen Huang đang cân nhắc quay lại ghế CEO, với một nhóm lãnh đạo công nghệ đứng ra vận động. Thông tin này dẫn nguồn thân cận và <b>chưa được Nvidia xác nhận</b>.",
+        "Cổ phiếu Nvidia đã giảm khoảng <b>13%</b> trong tuần trước. Kết quả kinh doanh quý 3 sẽ được công bố rạng sáng thứ Tư 18/11 giờ Việt Nam, nên anh em theo dõi cổ phiếu công nghệ có thêm một mốc cần chú ý."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "15/11",
+      "url": "https://www.cnbc.com/2026/11/15/bessent-nvidia-ceo-lutnick-megaspeed.html"
+    },
+    {
+      "tieu_de": "Kinh tế Nhật bất ngờ co lại, Fed vẫn giữ giọng cứng rắn",
+      "doan": [
+        "Tuần mới mở đầu bằng một số liệu vĩ mô trái với dự báo.",
+        "GDP quý 3 của Nhật giảm <b>0,1%</b> (tính theo năm) so với quý trước, trong khi giới phân tích dự báo tăng 0,3%. Nguyên nhân chính là chi phí nhập khẩu năng lượng tăng và tiêu dùng trong nước yếu đi.",
+        "Bên kia Thái Bình Dương, Chủ tịch Fed Kansas City Jeffrey Schmid nói lạm phát Mỹ vẫn cao hơn nhiều so với mục tiêu 2% và đang đi sai hướng, theo Reuters. Cuộc họp tiếp theo của Fed diễn ra ngày 8–9/12.",
+        "Các số liệu vĩ mô trong tuần này vì thế sẽ được thị trường theo dõi khá kỹ."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "16/11",
+      "url": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html"
+    },
+    {
+      "tieu_de": "Một sàn lớn ở Hàn Quốc báo lộ dữ liệu khách hàng. Tiền không mất, nhưng rủi ro nằm ở đâu?",
+      "doan": [
+        "Theo Cointelegraph, một sàn giao dịch lớn của Hàn Quốc thông báo hôm Chủ nhật rằng máy chủ của đối tác chăm sóc khách hàng đã bị xâm nhập. Dữ liệu có thể bị lộ gồm tên, số điện thoại, email, số tài khoản ngân hàng và địa chỉ ví của những người từng liên hệ tổng đài.",
+        "Sàn cho biết hệ thống tài khoản, giao dịch và ví được tách riêng, <b>chưa ghi nhận trường hợp mất tiền</b>, và chưa công bố số khách hàng bị ảnh hưởng.",
+        "Vấn đề là thông tin cá nhân bị lộ thường được dùng để giả danh nhân viên hỗ trợ. Với bất kỳ sàn nào, anh em nên cẩn trọng với cuộc gọi, tin nhắn tự xưng là bộ phận hỗ trợ và không cung cấp mật khẩu hay mã xác thực."
+      ],
+      "nguon": "Cointelegraph",
+      "ngay_nguon": "15/11",
+      "url": "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information"
+    }
+  ],
+  "lich": [
+    ["09:00", "Trung Quốc: bán lẻ, sản xuất công nghiệp tháng 10"],
+    ["20:30", "Mỹ: chỉ số sản xuất Empire State tháng 11"],
+    ["17/11 20:30", "Doanh số bán lẻ Mỹ tháng 10"],
+    ["18/11 rạng sáng", "Nvidia công bố kết quả kinh doanh quý 3"],
+    ["19/11 02:00", "Biên bản cuộc họp gần nhất của Fed"]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "ngay_iso": "2026-11-13",
+  "gio": "08:30",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "CEO Nvidia rời ghế, Mỹ lần theo tiền của hacker Triều Tiên, còn ông Trump thì nói không cần Iran",
+  "mo_dau": "Thị trường vừa có thêm một đêm đỏ, và lần này lực kéo đến từ Phố Wall. Chart giảm sâu, nhưng những chuyện đáng chú ý nhất lại nằm phía sau: từ chiếc ghế vừa bỏ trống ở Nvidia, khoản tiền tỷ đô đang bị truy theo dấu hacker cho tới một dòng trạng thái của ông Trump về Iran.",
+  "tin": [
+    {
+      "tieu_de": "Jensen Huang rời ghế CEO Nvidia. Ai đang cầm lái?",
+      "doan": [
+        "Câu chuyện anh em theo dõi suốt tuần đã có hồi kết, nhanh hơn nhiều người nghĩ.",
+        "Tối qua, Nvidia thông báo ông Jensen Huang <b>từ chức CEO và rời hội đồng quản trị</b>, có hiệu lực ngay. Giám đốc tài chính Colette Kress tạm thời điều hành, còn hội đồng quản trị thuê hãng luật độc lập để điều tra.",
+        "Cổ phiếu Nvidia có lúc giảm khoảng <b>14%</b> đầu phiên, sau đó thu hẹp và đóng cửa giảm khoảng 4,3%. Chứng khoán Mỹ giảm nhẹ, ba chỉ số chính cùng mất khoảng 0,4%.",
+        "Đáng chú ý, Nvidia vẫn giữ lịch công bố kết quả kinh doanh quý 3 vào rạng sáng 18/11 giờ Việt Nam. Đây sẽ là lần đầu ban lãnh đạo tạm quyền trả lời nhà đầu tư."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "12/11",
+      "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html"
+    },
+    {
+      "tieu_de": "BTC thấp nhất gần 12 tuần, ETF rút ròng 5 phiên liền",
+      "doan": [
+        "Cú sốc từ Nvidia lan sang crypto khá nhanh.",
+        "BTC có lúc xuống dưới <b>71.000 USD</b>, vùng thấp nhất trong gần 12 tuần, còn ETH xuống dưới mốc 2.000 USD. Theo The Block dẫn dữ liệu thanh lý, hơn <b>750 triệu USD</b> vị thế phái sinh bị đóng trong 24 giờ, phần lớn là lệnh long.",
+        "Dòng tiền tổ chức cũng chưa quay lại. ETF spot BTC tại Mỹ rút ròng gần <b>300 triệu USD</b> trong phiên 11/11, phiên thứ năm liên tiếp, nâng tổng số rút lên khoảng 1,44 tỷ USD. ETF spot ETH cũng rút ròng gần 145 triệu USD.",
+        "Tối nay còn số liệu PPI của Mỹ. Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "The Block, Farside",
+      "ngay_nguon": "12/11",
+      "url": "https://www.theblock.co/news/markets/2026-11-12-bitcoin-12-week-low-jensen-huang-exit-nvidia-438992"
+    },
+    {
+      "tieu_de": "Mỹ được phép thu giữ 1,2 tỷ USD từ vụ hack sàn lớn nhất thế giới",
+      "doan": [
+        "Vụ hack cuối tháng 10 vừa có diễn biến mới, lần này là tin tích cực hơn.",
+        "Bộ Tư pháp Mỹ cho biết đã được tòa cho phép thu giữ hơn <b>1,2 tỷ USD</b> liên quan đến vụ tấn công sàn giao dịch lớn nhất thế giới, vụ việc được quy cho hacker Triều Tiên. Tính chung, hơn <b>2,7 tỷ USD</b> đã bị giới chức Mỹ và các công ty tư nhân đóng băng, trên tổng thiệt hại hơn 6 tỷ USD.",
+        "Cùng đợt này, Mỹ còn triệt phá hạ tầng của một chiến dịch lừa đảo tên \"FaceStealer\". Cách làm: mời nạn nhân vào cuộc gọi video giả, có hình người quen được dựng bằng deepfake, rồi viện cớ lỗi kỹ thuật để dụ cài phần mềm độc hại. Thiệt hại hơn <b>400 triệu USD</b> trong 18 tháng.",
+        "Hiểu đơn giản: thấy mặt người quen trên video chưa chắc đã là người quen. Anh em không cài bất cứ phần mềm nào theo yêu cầu trong một cuộc gọi, và nên xác nhận lại qua một kênh khác."
+      ],
+      "nguon": "The Block, CoinDesk",
+      "ngay_nguon": "12/11",
+      "url": "https://www.theblock.co/news/business/2026-11-12-doj-seize-1-2-billion-binance-hack-north-korea-facestealer-439065"
+    },
+    {
+      "tieu_de": "Ông Trump nói không cần thỏa thuận với Iran, dầu tăng hơn 3%",
+      "doan": [
+        "Trong lúc cả thị trường nhìn về Nvidia, một dòng trạng thái trên mạng xã hội của ông Trump cũng đủ làm giá dầu đổi chiều.",
+        "Tổng thống Mỹ viết rằng Mỹ không cần một thỏa thuận với Iran. Dầu Brent tăng khoảng <b>3,3%</b> lên gần 96 USD/thùng.",
+        "Lợi suất trái phiếu Mỹ 10 năm cũng trở lại trên <b>5%</b>, còn thị trường gần như đã mặc định việc Fed nâng lãi suất ở cuộc họp 8–9/12. Nói nôm na: dầu đắt hơn và lãi suất cao hơn là hai thứ anh em sẽ còn nghe nhắc nhiều trong những tuần tới."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "12/11",
+      "url": "https://www.cnbc.com/2026/11/12/oil-prices-jump-after-trump-says-no-iran-deal-needed-weve-got-their-strait.html"
+    },
+    {
+      "tieu_de": "Hai cơ quan quản lý crypto của Mỹ sắp có thêm người",
+      "doan": [
+        "Một tin pháp lý ít ồn ào hơn nhưng đáng để anh em ghi nhận.",
+        "Theo CoinDesk, ông Trump vừa đề cử <b>hai ủy viên cho SEC và hai ủy viên cho CFTC</b>, lần đầu tiên sau khoảng một năm, trong đó có một người thuộc đảng Dân chủ. Hiện SEC chỉ còn hai ủy viên, còn CFTC chỉ có một mình chủ tịch.",
+        "Các đề cử còn phải qua Thượng viện phê chuẩn."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "12/11",
+      "url": "https://www.coindesk.com/policy/2026/11/12/u-s-president-names-cftc-sec-nominees-for-first-time-in-a-year"
+    }
+  ],
+  "lich": [
+    ["20:30", "PPI Mỹ tháng 10"],
+    ["18/11 rạng sáng", "Nvidia công bố kết quả kinh doanh quý 3"],
+    ["18–19/11", "Dự kiến gặp gỡ Trump – Tập Cận Bình tại APEC"]
+  ]
+}

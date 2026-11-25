@@ -1,0 +1,74 @@
+{
+  "so": "001",
+  "ngay_iso": "2026-11-03",
+  "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · AN TOÀN TÀI KHOẢN",
+    "tieu_de": "Sàn bị hack 6,3 tỷ USD <hl>mở lại rút BTC, ETH</hl>",
+    "sapo": "Một sàn giao dịch lớn đã mở lại lệnh rút từ ngày 1/11, ưu tiên BTC và ETH, sau vụ hack được ghi nhận là <b>lớn nhất từ trước tới nay</b>.",
+    "than": "Sàn cho biết đã bù khoảng 95% tài sản bị đánh cắp từ nguồn dự trữ riêng. Theo Reuters, dòng tiền rút ra đã <b>ổn định dần</b> sau khi hệ thống hoạt động trở lại. FBI quy trách nhiệm cho nhóm TraderTraitor của Triều Tiên.",
+    "nguon": "Reuters",
+    "nguon_url": "https://www.khaleejtimes.com/business/binance-sees-outflows-stabilising-as-exchange-returns-online-after-63-billionheist",
+    "hop": {
+      "nhan": "VỤ HACK · SỐ LIỆU",
+      "dong": [
+        [
+          "Tài sản bị đánh cắp",
+          "~6,3 tỷ USD",
+          false
+        ],
+        [
+          "Đã bù từ dự trữ",
+          "~95%",
+          true
+        ],
+        [
+          "Rút ra sau khi mở lại",
+          "3,64 tỷ USD",
+          false
+        ]
+      ],
+      "ghi": "Số liệu theo Reuters, ngày 2/11."
+    }
+  },
+  "chu_y": [
+    {
+      "tieu_de": "ISM sản xuất Mỹ <hl>vượt dự báo</hl>",
+      "mo_ta": "PMI tháng 10 đạt <b>55,5</b>, cao hơn mức 54,5 của tháng trước và của consensus.",
+      "nguon": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-11/ism-pmi-reports-roundup-october-2026-manufacturing/"
+    },
+    {
+      "tieu_de": "ETF spot ETH <hl>tiếp tục rút ròng</hl>",
+      "mo_ta": "Phiên 2/11 ghi nhận <b>−139,7 triệu USD</b>, nối dài chuỗi phiên rút từ cuối tháng 10.",
+      "nguon": "Farside Investors",
+      "url": "https://farside.co.uk/eth/"
+    },
+    {
+      "tieu_de": "BTC <hl>thấp hơn 8%</hl> so với một tháng trước",
+      "mo_ta": "Sáng 2/11 (giờ Mỹ), BTC giao dịch quanh <b>77.750 USD</b>.",
+      "nguon": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-11-02-2026/"
+    }
+  ],
+  "etf": {
+    "phien": "2026-11-02"
+  },
+  "lich": [
+    [
+      "22:00",
+      "JOLTS Mỹ T9 (việc làm trống)"
+    ],
+    [
+      "Tối",
+      "Mỹ bắt đầu bầu cử giữa kỳ"
+    ]
+  ],
+  "goc": {
+    "so": "95%",
+    "nhan": "TÀI SẢN ĐÃ ĐƯỢC BÙ",
+    "loi": "Rủi ro đối tác vẫn là rủi ro lớn nhất khi để tài sản trên sàn. Quỹ dự phòng giúp hạn chế thiệt hại, nhưng <b>bật xác thực hai lớp</b> và khóa danh sách địa chỉ rút vẫn là lớp bảo vệ cơ bản của mỗi tài khoản."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, Reuters, ISM, Fortune."
+}

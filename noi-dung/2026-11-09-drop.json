@@ -1,0 +1,65 @@
+{
+  "ngay_iso": "2026-11-09",
+  "gio": "07:00",
+  "tieu_de_lon": "CEO Nvidia thừa nhận ngoại tình, đàm phán Mỹ – Iran bế tắc, BTC về đáy từ tháng 8",
+  "mo_dau": "Một cuối tuần dày tin xấu: bê bối ở doanh nghiệp đầu tàu AI, đàm phán Trung Đông chững lại, và thị trường crypto mở tuần với làn sóng thanh lý.",
+  "tin": [
+    {
+      "tieu_de": "Jensen Huang thừa nhận không chung thủy, Nvidia mở điều tra độc lập",
+      "doan": [
+        "Trong thư gửi nhân viên, CEO Nvidia Jensen Huang thừa nhận đã <b>không chung thủy với vợ</b> và xin lỗi. Người phụ nữ liên quan là một giám đốc của công ty Megaspeed, người mà tình báo Mỹ nghi đã chuyển thông tin cho Bắc Kinh.",
+        "Hội đồng quản trị Nvidia mở <b>cuộc điều tra độc lập</b> về các cáo buộc gián điệp, nhưng cho biết chưa có lý do để tin an ninh quốc gia hay bí mật công ty bị xâm phạm. Ông Huang vẫn giữ chức CEO; Trung Quốc gọi các cáo buộc là bôi nhọ.",
+        "Tối Chủ nhật (giờ Mỹ), cổ phiếu Nvidia giao dịch ngoài giờ giảm khoảng <b>3,4%</b>; hợp đồng tương lai Nasdaq 100 mở cửa giảm 0,8%."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "08/11",
+      "url": "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html"
+    },
+    {
+      "tieu_de": "Rubio: đàm phán với Iran chưa thể đột phá",
+      "doan": [
+        "Trên đường tới cuộc họp ngoại trưởng G7 tại Paris, Ngoại trưởng Mỹ Rubio nói đàm phán với Iran <b>chưa ở ngưỡng đột phá</b> và gọi một số đòi hỏi của Tehran là phi lý. Ông cho biết Mỹ sẽ hành động nếu tàu hàng hoặc lực lượng Mỹ bị đe dọa.",
+        "Trước đó vài giờ, Tổng thống Trump nói với CNN rằng khả năng Mỹ tấn công thêm là <b>rất thấp</b> nếu Iran ký một thỏa thuận chặt chẽ."
+      ],
+      "nguon": "AP",
+      "ngay_nguon": "08/11",
+      "url": "https://www.click2houston.com/news/politics/2026/11/09/rubio-says-trumps-war-against-iran-not-necessarily-popular-but-needed-to-stop-a-nuclear-threat/"
+    },
+    {
+      "tieu_de": "BTC chạm đáy từ tháng 8, ETH chịu thanh lý nặng nhất",
+      "doan": [
+        "Đêm Chủ nhật (giờ Mỹ), BTC có lúc xuống khoảng <b>73.700 USD</b>, thấp nhất từ tháng 8, rồi hồi lên trên 75.000 USD. Lúc 06:30 sáng nay, BTC giảm 1,7% trong 24 giờ, ETH giảm 4,7%.",
+        "Theo CoinGlass, khoảng 856 triệu USD vị thế bị thanh lý trong 24 giờ, <b>hơn 90% là lệnh long</b>. ETH chiếm phần lớn với khoảng 448 triệu USD, BTC khoảng 272 triệu USD.",
+        "Chỉ số Fear & Greed ở mức 28, vùng Fear."
+      ],
+      "nguon": "Yahoo Finance (dữ liệu CoinGlass)",
+      "ngay_nguon": "09/11",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-liquidations-surge-bitcoin-falls-233620219.html"
+    },
+    {
+      "tieu_de": "Tuần của dữ liệu lạm phát",
+      "doan": [
+        "Cục Thống kê Lao động Mỹ công bố <b>CPI tháng 10 lúc 20:30 thứ Ba 10/11</b> và PPI tháng 10 lúc 20:30 thứ Sáu 13/11 (giờ Việt Nam).",
+        "Cùng ngày 10/11, Mỹ, Nga và Ukraine bước vào vòng đàm phán thứ tư tại Abu Dhabi. Cuộc họp FOMC tiếp theo diễn ra ngày 8–9/12.",
+        "Khung giờ công bố dữ liệu lớn thường biến động mạnh, kể cả ở thị trường crypto. Anh em dùng đòn bẩy nên chủ động quản lý rủi ro quanh các mốc giờ này."
+      ],
+      "nguon": "BLS",
+      "ngay_nguon": "lịch công bố",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    }
+  ],
+  "lich": [
+    [
+      "20:40",
+      "Bowman (Fed) phát biểu"
+    ],
+    [
+      "10/11 16:00",
+      "Waller (Fed) phát biểu"
+    ],
+    [
+      "10/11 20:30",
+      "CPI Mỹ tháng 10"
+    ]
+  ]
+}

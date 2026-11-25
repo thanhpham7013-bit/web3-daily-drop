@@ -1,0 +1,29 @@
+{
+  "so": "006", "ngay_iso": "2026-11-08", "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · DÒNG TIỀN TỔ CHỨC",
+    "tieu_de": "ETF spot BTC <hl>tuần rút ròng tệ nhất</hl> từ tháng 6",
+    "sapo": "Nhóm ETF spot BTC tại Mỹ rút ròng 1,28 tỷ USD trong tuần 2–6/11, đưa dòng tiền <b>từ đầu năm 2026 về âm</b>.",
+    "than": "ETF spot ETH cũng ghi nhận <b>tuần rút ròng thứ sáu liên tiếp</b>, với 365 triệu USD rời quỹ. Bốn trong năm phiên của tuần là phiên rút ròng ở cả hai nhóm quỹ.",
+    "nguon": "The Block", "nguon_url": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984",
+    "hop": {
+      "nhan": "NETFLOW ETF SPOT · TUẦN 2–6/11",
+      "dong": [["BTC, cả tuần", "−1,28 tỷ USD", true], ["BTC, từ đầu năm", "−914 triệu USD", false], ["ETH, cả tuần", "−365 triệu USD", false]],
+      "ghi": "Tổng 5 phiên theo Farside; số từ đầu năm theo The Block (SoSoValue)."
+    }
+  },
+  "chu_y": [
+    {"tieu_de": "BTC chạm <hl>mức thấp nhất từ giữa tháng 9</hl>", "mo_ta": "Đáy trong phiên 6/11 quanh <b>75.400 USD</b>, đóng tuần gần 75.750 USD.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/06/live-updates-nasdaq-100-futures-rally-points-to-stock-market-respite"},
+    {"tieu_de": "Lệnh của FinCEN <hl>chưa có hiệu lực</hl>", "mo_ta": "Ví khách hàng của sàn bị nhắm tới <b>chưa bị phong tỏa</b>; lệnh áp dụng 30 ngày sau khi đăng công báo.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows"},
+    {"tieu_de": "Xác suất Fed tăng lãi suất <hl>khoảng 77%</hl>", "mo_ta": "Thị trường định giá khả năng tăng lãi suất <b>tại cuộc họp 9/12</b>.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/06/live-updates-nasdaq-100-futures-rally-points-to-stock-market-respite"}
+  ],
+  "etf": {"phien": "2026-11-06"},
+  "lich": [["09/11", "Bowman (Fed) phát biểu (20:40)"], ["10/11", "CPI Mỹ T10 (20:30)"], ["13/11", "PPI Mỹ T10 (20:30)"]],
+  "goc": {
+    "so": "−1,28 tỷ",
+    "nhan": "USD · ETF BTC TUẦN QUA",
+    "loi": "Dòng tiền ETF phản ánh khẩu vị của nhà đầu tư tổ chức tại Mỹ. Vì vậy, <b>xu hướng qua nhiều tuần</b> có ý nghĩa hơn số liệu của một phiên đơn lẻ, nhất là khi dòng tiền từ đầu năm vừa chuyển sang âm."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, The Block, CoinDesk."
+}

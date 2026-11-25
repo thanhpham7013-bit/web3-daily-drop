@@ -1,0 +1,27 @@
+{
+  "ngay_iso": "2026-11-10",
+  "tam_diem": "Chứng khoán Mỹ tăng hơn 2% và giá dầu giảm gần 6% nhờ kỳ vọng vào đàm phán Mỹ – Iran, trong khi BTC kết thúc phiên Mỹ giảm khoảng 1,1%. Tối nay 20:30 công bố <b>CPI Mỹ tháng 10</b>, dữ liệu lạm phát lớn cuối cùng trước cuộc họp Fed tháng 12.",
+  "vi_mo": [
+    {"tieu_de": "Dầu giảm mạnh", "noi_dung": "Brent mất <b>5,85%</b> còn 92,57 USD/thùng sau khi Tổng thống Trump nói khả năng Mỹ tấn công Iran là rất thấp nếu đàm phán tiến triển.", "nguon": "Reuters", "url": "https://www.thestar.com.my/business/business-news/2026/11/10/stocks-jump-as-oil-tumbles-nvidia-falls-amid-internal-probe"},
+    {"tieu_de": "Phố Wall hồi mạnh", "noi_dung": "S&P 500 tăng <b>2,35%</b> lên 7.549,94 điểm, Nasdaq tăng 2,74%; riêng Nvidia giảm 4,2% khi hội đồng quản trị mở cuộc điều tra liên quan đến CEO."},
+    {"tieu_de": "Kỳ vọng Fed tăng lãi suất", "noi_dung": "Hợp đồng tương lai định giá <b>84% khả năng</b> Fed tăng lãi suất tháng 12; lợi suất trái phiếu Mỹ 10 năm ở 4,874%."},
+    {"tieu_de": "Mỹ – Trung gia hạn đình chiến thương mại", "noi_dung": "Trung Quốc gia hạn thỏa thuận thêm <b>2 tháng</b>, trước cuộc gặp dự kiến giữa hai nguyên thủ tại APEC tuần tới.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/daybook-us/2026/11/09/bitcoin-bulls-can-t-rely-on-etf-flows"}
+  ],
+  "crypto": [
+    {"tieu_de": "BTC chạm đáy từ tháng 8", "noi_dung": "BTC xuống khoảng <b>73.761 USD</b> tối Chủ nhật (giờ Mỹ), sát đường trung bình 200 ngày, rồi hồi về quanh 75.000 USD; ETH có lúc giảm 5,9% về gần 2.100 USD.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/09/bitcoin-drops-then-pops-as-nvidia-cheating-scandal-and-failed-iran-talks-trigger-volatility"},
+    {"tieu_de": "Thanh lý 1,1 tỷ USD", "noi_dung": "Khoảng <b>913 triệu USD</b> đến từ vị thế long; khối lượng hợp đồng tương lai tăng hơn 200%, lên khoảng 180 tỷ USD.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/09/tech-selloff-weighs-on-crypto-majors"},
+    {"tieu_de": "ETF spot BTC âm từ đầu năm", "noi_dung": "Tuần 2–6/11 rút ròng <b>1,28 tỷ USD</b>, lớn nhất từ cuối tháng 6, đưa lũy kế 2026 về khoảng −914 triệu USD; ETF spot ETH rút ròng 365 triệu USD.", "nguon": "The Block", "url": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"},
+    {"tieu_de": "Sàn chứng khoán New York token hóa cổ phiếu", "noi_dung": "NYSE chọn một blockchain công khai để <b>thanh toán giao dịch cổ phiếu token hóa</b>, theo Bloomberg.", "nguon": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/09/live-news-nvidia-slides-on-ceo-allegations-as-bitcoin-hovers-just-above-its-200-day-average"}
+  ],
+  "phap_ly": [
+    {"tieu_de": "Mỹ rút đề xuất siết báo cáo chuyển tiền", "noi_dung": "FinCEN và Fed rút hai đề xuất từ năm 2020 vốn định hạ ngưỡng báo cáo chuyển tiền xuyên biên giới <b>từ 3.000 xuống 250 USD</b>.", "nguon": "PYMNTS", "url": "https://www.pymnts.com/cryptocurrency/2026/feds-pull-proposals-for-reporting-crypto-transactions/"},
+    {"tieu_de": "Thượng viện Mỹ yêu cầu hồ sơ doanh nghiệp crypto", "noi_dung": "Thượng nghị sĩ Blumenthal, người sắp chủ trì Tiểu ban Điều tra thường trực, đề nghị bốn doanh nghiệp crypto nộp hồ sơ <b>trước ngày 4/1/2027</b>.", "nguon": "Unchained", "url": "https://unchainedcrypto.com/with-probe-gavel-in-reach-blumenthal-warns-binance-and-tether-of-alternative-measures/"},
+    {"vn": true, "tieu_de": "Rủi ro phong tỏa tài khoản khi giao dịch P2P", "noi_dung": "Theo một chuyên gia tại diễn đàn ngày 6/11, người bán P2P có thể bị <b>phong tỏa tài khoản ngân hàng</b> nếu tiền nhận về liên quan đến lừa đảo.", "nguon": "CafeF", "url": "https://cafef.vn/chuyen-gia-vo-tinh-tiep-nhan-dong-tien-sau-tai-khoan-ngan-hang-cua-nha-dau-tu-co-the-bi-dieu-tra-phong-toa-188261109151155329.chn"},
+    {"vn": true, "tieu_de": "Thông tư 165/2026/TT-BTC", "noi_dung": "Quy định báo cáo, công bố thông tin cho thị trường tài sản mã hóa thí điểm <b>có hiệu lực từ 18/12/2026</b>.", "nguon": "Thời báo Tài chính", "url": "https://thoibaotaichinhvietnam.vn/huong-dan-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa-206318.html"}
+  ],
+  "lich": [["16:00", "Thống đốc Fed Waller phát biểu về triển vọng kinh tế"], ["20:30", "CPI Mỹ tháng 10 · consensus +0,3% m/m, lõi +0,2%"]],
+  "nguon_them": [
+    {"nguon": "BLS", "url": "https://www.bls.gov/schedule/news_release/cpi.htm"},
+    {"nguon": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"}
+  ]
+}

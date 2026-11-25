@@ -1,0 +1,66 @@
+{
+  "ngay_iso": "2026-11-08",
+  "gio": "07:00",
+  "tieu_de_lon": "Mỹ không kích Iran, ETF BTC có tuần rút vốn tệ nhất từ tháng 6",
+  "mo_dau": "Cuối tuần nóng lên ở cả Trung Đông lẫn Ukraine, trong khi số liệu tổng kết cho thấy dòng tiền tổ chức rời thị trường crypto mạnh nhất trong hơn 4 tháng.",
+  "tin": [
+    {
+      "tieu_de": "Mỹ không kích Iran, Nga dồn dập tấn công Kyiv",
+      "doan": [
+        "Đêm 6/11, Mỹ không kích hệ thống phòng không của Iran trên đảo Qeshm. Tổng thống Trump gọi đây là hành động <b>\"nhỏ\"</b> và nói Mỹ đã đạt nhiều tiến triển trong đàm phán với Tehran. Iran tuyên bố bắn hạ một máy bay không người lái của Mỹ, phía Mỹ chưa xác nhận.",
+        "Bộ Tư lệnh Trung tâm Mỹ lập thêm lực lượng đặc nhiệm chặn các tuyến đường bộ và biển Caspi của Iran, mở rộng lệnh phong tỏa đường biển vốn đã chặn hơn <b>25 tỷ USD</b> dầu thô xuất khẩu.",
+        "Cùng đêm, Nga phóng 36 tên lửa đạn đạo và 172 máy bay không người lái vào khu vực Kyiv, trước vòng đàm phán Mỹ – Nga – Ukraine dự kiến ngày 10/11 tại Abu Dhabi."
+      ],
+      "nguon": "Euronews, AP",
+      "ngay_nguon": "07/11",
+      "url": "https://www.euronews.com/2026/11/07/us-launches-new-targeted-strikes-on-iran-as-trump-claims-progress-in-talks-with-tehran"
+    },
+    {
+      "tieu_de": "Dòng tiền ETF: một tuần đáng quên",
+      "doan": [
+        "Tuần 2–6/11, các quỹ ETF spot BTC tại Mỹ bị rút ròng <b>1,28 tỷ USD</b>, mức lớn nhất kể từ cuối tháng 6, đưa lũy kế từ đầu năm 2026 sang âm khoảng 914 triệu USD.",
+        "Riêng phiên thứ Sáu 6/11, ETF spot BTC rút ròng 411,9 triệu USD, ETF spot ETH rút ròng 93,3 triệu USD.",
+        "ETF spot ETH có <b>tuần rút ròng thứ sáu liên tiếp</b>, tổng cộng khoảng 365 triệu USD.",
+        "Tâm lý thị trường cũng chùng xuống: chỉ số Fear & Greed về <b>25</b>, vùng Extreme Fear."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "07/11",
+      "url": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"
+    },
+    {
+      "tieu_de": "CEO Nvidia trước sức ép điều tra",
+      "doan": [
+        "Sau một báo cáo của New York Times liên quan đến mối quan hệ giữa CEO Jensen Huang và một nữ giám đốc doanh nghiệp bị tình báo Mỹ nghi là tài sản tình báo Trung Quốc, giới lập pháp Mỹ bắt đầu vào cuộc.",
+        "Thượng nghị sĩ Chris Coons cam kết điều tra; chủ tịch một số ủy ban Hạ viện đề nghị ông Huang báo cáo. Các cáo buộc <b>chưa được xác nhận</b>.",
+        "Nvidia bác bỏ, cho biết các cuộc gặp là quan hệ kinh doanh thông thường. Nvidia là một trong những cổ phiếu đại diện cho làn sóng AI trên Phố Wall."
+      ],
+      "nguon": "Axios",
+      "ngay_nguon": "07/11",
+      "url": "https://www.axios.com/2026/11/07/jensen-huang-nvidia-congress-china-spy"
+    },
+    {
+      "tieu_de": "Lệnh của FinCEN: ví khách hàng chưa bị phong tỏa",
+      "doan": [
+        "Với sàn giao dịch nước ngoài bị Bộ Tài chính Mỹ nhắm tới, <b>ví của khách hàng chưa bị phong tỏa</b> và lệnh cắt khỏi hệ thống tài chính Mỹ chưa có hiệu lực.",
+        "Trong những sự việc như vậy, kẻ gian thường lợi dụng để gửi tin nhắn mạo danh \"hỗ trợ rút tiền\". Người dùng chỉ nên theo dõi thông báo trên kênh chính thức."
+      ],
+      "nguon": "CoinDesk",
+      "ngay_nguon": "07/11",
+      "url": "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows"
+    }
+  ],
+  "lich": [
+    [
+      "09/11 20:40",
+      "Bowman (Fed) phát biểu"
+    ],
+    [
+      "10/11",
+      "Đàm phán Mỹ – Nga – Ukraine tại Abu Dhabi"
+    ],
+    [
+      "10/11 20:30",
+      "CPI Mỹ tháng 10"
+    ]
+  ]
+}

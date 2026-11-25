@@ -1,0 +1,71 @@
+{
+  "ngay_iso": "2026-11-19",
+  "gio": "08:05",
+  "gio_so_lieu": "08:00",
+  "tieu_de_lon": "Fed bàn chuyện tăng lãi suất mạnh tay hơn, thương vụ IPO lớn nhất lịch sử chờ giờ chào sàn, còn tòa án thì vào cuộc vụ hack sàn lớn nhất thế giới",
+  "mo_dau": "Thị trường có thêm một đêm đỏ, BTC và ETH cùng rời vùng giá đã giữ suốt mấy ngày qua. Phía sau chart là khá nhiều chuyện đáng đọc: từ biên bản họp của Fed, một thương vụ IPO kỷ lục của ngành AI, lệnh phong tỏa hàng tỷ đô cho tới lời cảnh báo dành cho anh em dùng ví cứng.",
+  "tin": [
+    {
+      "tieu_de": "Biên bản Fed: gần như ai cũng muốn tăng lãi suất. Có người còn muốn tăng gấp đôi?",
+      "doan": [
+        "Tài liệu được chờ nhất tuần đã ra lúc 2 giờ sáng nay, và giọng điệu khá cứng rắn.",
+        "Theo CNBC, biên bản cuộc họp cuối tháng 10 cho thấy gần như tất cả quan chức Fed đều thấy cần tăng lãi suất thêm. Một vài người để ngỏ mức tăng lớn hơn 0,25 điểm phần trăm trong tháng 12 nếu số liệu lạm phát xấu.",
+        "Đáng chú ý, Thống đốc Christopher Waller nói có lẽ cần tăng <b>0,5 điểm phần trăm</b> ở cuộc họp 8–9/12. Chủ tịch Fed New York John Williams thì cho rằng chưa cần hành động mạnh.",
+        "Phố Wall chốt phiên trái chiều: Dow Jones giảm <b>1,1%</b>, S&P 500 giảm phiên thứ năm liên tiếp, Nasdaq tăng 0,4%.",
+        "Nói nôm na: thị trường gần như đã mặc định Fed tăng lãi suất trong tháng 12, giờ chỉ còn bàn là tăng bao nhiêu."
+      ],
+      "nguon": "CNBC",
+      "ngay_nguon": "18/11",
+      "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html"
+    },
+    {
+      "tieu_de": "BTC rời vùng 64K, chỉ số tâm lý về mức 10/100",
+      "doan": [
+        "Theo CoinDesk, sau phát biểu của ông Waller, BTC có lúc về quanh <b>62.450 USD</b>, ETH về quanh 1.754 USD. Chỉ số sợ hãi và tham lam ở mức <b>10/100</b>, tức \"sợ hãi tột độ\".",
+        "Dòng tiền quỹ cũng chưa ủng hộ: theo Cointelegraph, phiên 17/11 các quỹ ETF BTC giao ngay tại Mỹ bị rút ròng khoảng <b>240 triệu USD</b>. Số liệu phiên 18/11 đến lúc bản tin lên chưa kiểm được.",
+        "Đây là giai đoạn nhiều rủi ro, anh em chú ý theo dõi."
+      ],
+      "nguon": "CoinDesk, Cointelegraph",
+      "ngay_nguon": "18/11",
+      "url": "https://www.coindesk.com/business/2026/11/18/live-updates-bitcoin-stuck-near-usd65-000-as-popular-basis-trade-returns-dry-up"
+    },
+    {
+      "tieu_de": "Anthropic IPO hơn 81 tỷ USD. Có phải thương vụ này đang hút tiền khỏi crypto?",
+      "doan": [
+        "Tối nay Phố Wall đón thương vụ IPO lớn nhất từ trước tới nay.",
+        "Theo CNBC, công ty AI Anthropic chốt giá <b>83 USD/cổ phiếu</b>, cao hơn vùng dự kiến 70–78 USD, huy động khoảng <b>81,3 tỷ USD</b>. Một số nguồn tính cả phần phát hành riêng lẻ nên đưa con số hơn 94 tỷ USD.",
+        "Trong cộng đồng đang có ý kiến cho rằng thương vụ này hút vốn khỏi crypto. Tuy vậy, các nhà phân tích được CoinDesk dẫn lời cho rằng lý do chính của đợt giảm vẫn là kỳ vọng lãi suất tăng."
+      ],
+      "nguon": "CNBC, CoinDesk",
+      "ngay_nguon": "18/11",
+      "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+    },
+    {
+      "tieu_de": "Vụ hack sàn lớn nhất thế giới: tòa án ra lệnh phong tỏa 6,5 tỷ USD",
+      "doan": [
+        "Vụ hack cuối tháng 10 có thêm một diễn biến pháp lý.",
+        "Theo The Block, tòa án tại trung tâm tài chính Abu Dhabi đã ra <b>lệnh phong tỏa toàn cầu</b> trị giá <b>6,5 tỷ USD</b> đối với những kẻ chưa xác định danh tính đứng sau vụ tấn công.",
+        "Lưu ý cho anh em: 6,5 tỷ là giá trị của lệnh, <b>không phải số tiền đã lấy lại</b>. Nói dễ hiểu, lệnh này cho sàn cơ sở pháp lý để yêu cầu các bên khác giữ lại tài sản khi dòng tiền bẩn đi qua."
+      ],
+      "nguon": "The Block",
+      "ngay_nguon": "18/11",
+      "url": "https://www.theblock.co/news/business/2026-11-18-binance-freezing-court-order-adgm-crypto-october-hack-443491"
+    },
+    {
+      "tieu_de": "Ví cứng mới mua cũng có thể đã bị can thiệp từ trước",
+      "doan": [
+        "Theo Decrypt, một hãng ví cứng lớn xác nhận có thiết bị bán tại Berlin đã <b>bị cấy chip</b> trước khi tới tay người mua, và đang điều tra thêm hai trường hợp ở Dubai với tổng thiệt hại khoảng <b>604.000 USD</b>. Hãng cho biết chưa ghi nhận trường hợp nào với thiết bị mua trực tiếp từ trang chính thức.",
+        "Bài học khá rõ: ví cứng cần có nguồn gốc từ kênh chính hãng, và anh em không dùng thiết bị có dấu hiệu đã bị mở hay cài đặt sẵn."
+      ],
+      "nguon": "Decrypt",
+      "ngay_nguon": "18/11",
+      "url": "https://decrypt.co/383586/ledger-confirms-tampered-bitcoin-wallets-berlin-spreads-beyond-asia"
+    }
+  ],
+  "lich": [
+    ["Trong ngày", "Cuộc gặp Trump – Tập Cận Bình bên lề APEC tại Thâm Quyến"],
+    ["20:30", "Số đơn trợ cấp thất nghiệp lần đầu của Mỹ"],
+    ["Từ 21:30", "Cổ phiếu Anthropic bắt đầu giao dịch trên Nasdaq"],
+    ["20/11 22:00", "Niềm tin tiêu dùng Mỹ tháng 11 (Đại học Michigan)"]
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "so": "004",
+  "ngay_iso": "2026-11-06",
+  "mau_thu": true,
+  "gia": "tu-dong",
+  "tam_diem": {
+    "nhan": "TÂM ĐIỂM · THỊ TRƯỜNG",
+    "tieu_de": "Hơn <hl>1,1 tỷ USD</hl> bị thanh lý, BTC xóa đà tăng",
+    "sapo": "Đợt bán tháo nhóm cổ phiếu AI kéo Nasdaq 100 giảm 6,4%, <b>phiên tệ nhất kể từ tháng 3/2020</b>, và lan sang thị trường crypto.",
+    "than": "BTC xuống đáy trong phiên 75.568 USD, xóa toàn bộ mức tăng sau bầu cử; ETH giảm hơn 7%. <b>Phần lớn vị thế bị thanh lý là long</b>.",
+    "nguon": "The Block",
+    "nguon_url": "https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434",
+    "hop": {
+      "nhan": "PHIÊN 5/11 (GIỜ MỸ)",
+      "dong": [
+        [
+          "Đáy trong phiên BTC",
+          "75.568 USD",
+          false
+        ],
+        [
+          "Thanh lý 24h",
+          "~1,1 tỷ USD",
+          true
+        ],
+        [
+          "Nasdaq 100",
+          "−6,4%",
+          false
+        ]
+      ],
+      "ghi": "Số liệu theo The Block và CoinDesk."
+    }
+  },
+  "chu_y": [
+    {
+      "tieu_de": "Sự cố công nghệ <hl>báo cáo trong 24 giờ</hl>",
+      "mo_ta": "Sàn thí điểm phải báo UBCKNN mọi sự cố <b>ảnh hưởng tới giao dịch của khách hàng</b>.",
+      "nguon": "VnEconomy",
+      "url": "https://vneconomy.vn/san-tai-san-ma-hoa-viet-nam-su-co-cong-nghe-phai-bao-cao-trong-vong-24h.htm"
+    },
+    {
+      "tieu_de": "ETF spot BTC <hl>rút ròng 430 triệu USD</hl>",
+      "mo_ta": "Phiên 5/11 xóa phần lớn dòng tiền vào sau bầu cử; ETF ETH <b>−99,9 triệu USD</b>.",
+      "nguon": "Farside Investors",
+      "url": "https://farside.co.uk/btc/"
+    },
+    {
+      "tieu_de": "Ngân hàng Anh <hl>nâng lãi suất lên 4%</hl>",
+      "mo_ta": "Mức tăng <b>0,25 điểm phần trăm</b>, với tỷ lệ bỏ phiếu 8-1.",
+      "nguon": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
+    }
+  ],
+  "etf": {
+    "phien": "2026-11-05"
+  },
+  "lich": [
+    [
+      "20:30",
+      "Báo cáo việc làm Mỹ T10"
+    ],
+    [
+      "22:00",
+      "Niềm tin tiêu dùng Michigan"
+    ],
+    [
+      "10/11",
+      "CPI Mỹ T10 (20:30)"
+    ]
+  ],
+  "goc": {
+    "so": "−6,4%",
+    "nhan": "NASDAQ 100",
+    "loi": "Phiên 5/11 cho thấy BTC vẫn <b>tương quan chặt với cổ phiếu công nghệ</b> trong các nhịp bán tháo diện rộng; dữ liệu thanh lý và funding thường phản ứng gần như ngay lập tức."
+  },
+  "chan": "Bản gửi thử nghiệm. Số liệu lúc 06:30 GMT+7. Nguồn: CoinGecko, alternative.me, Farside, The Block, CoinDesk, VnEconomy."
+}
